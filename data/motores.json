@@ -212,5 +212,63 @@
         "url": "https://www.fiatforum.com/threads/1-6-multijet-cambelt-intervals.475563"
       }
     ]
+  },
+  {
+    "slug": "psa-2-0-hdi-dw10",
+    "nombre": "2.0 HDi 136 CV (DW10BTED4)",
+    "marca": "Peugeot / Citroën",
+    "codigos": "DW10BTED4 (RHR)",
+    "anios": "2004-2010",
+    "coches": "Peugeot 307, 407; Citroën C4 I",
+    "tipo": "Correa seca",
+    "km": 150000,
+    "anos": 10,
+    "km_severo": null,
+    "nota": "PSA indica 150.000 km o 10 años en los motores anteriores a 2005 y 240.000 km o 10 años en los posteriores. Usamos el intervalo más corto: si no sabes de qué año es el motor, cámbiala a los 150.000 km.",
+    "fuentes": [
+      {
+        "titulo": "L'argus – Tabla de intervalos PSA (2.0 HDi 136)",
+        "url": "https://www.largus.fr/forum-auto/tutoriels-et-topics-de-reference/tuto-preconisations-changement-courroies-de-distribution/243826.html"
+      },
+      {
+        "titulo": "AutoHints – PSA DW10BTED4 136 CV: 240.000 km o 10 años",
+        "url": "https://www.autohints.com/psa-rhr-dw10bted4-2l-136hp-inline-4-cylinder-engine-2592"
+      },
+      {
+        "titulo": "French Car Forum – 2.0 HDi 136: 10 años",
+        "url": "https://frenchcarforum.co.uk/forum/viewtopic.php?p=180391"
+      }
+    ]
+  },
+  {
+    "slug": "opel-2-0-cdti-a20dth",
+    "nombre": "2.0 CDTI 160 CV (A20DTH)",
+    "marca": "Opel",
+    "codigos": "A20DTH",
+    "anios": "2008-2013",
+    "coches": "Insignia A, Astra J",
+    "tipo": "Correa seca",
+    "km": 120000,
+    "anos": 10,
+    "km_severo": null,
+    "nota": "Opel marca el cambio de correa a los 120.000 km, con un máximo de 10 años. Alguna guía da 150.000 km; usamos el intervalo más corto.",
+    "fuentes": [
+      {
+        "titulo": "Auto-ABC – Insignia 2.0 CDTI 160: correa cada 120.000 km",
+        "url": "https://www.auto-abc.eu/Opel-Insignia/v9237-2008"
+      },
+      {
+        "titulo": "Auto-ABC – Astra J 2.0 CDTI 160: correa cada 120.000 km",
+        "url": "https://www.auto-abc.eu/opel-astra/v3579-2010"
+      },
+      {
+        "titulo": "L'argus – Tabla de intervalos Opel (2.0 CDTI 160: 120.000 km o 10 años)",
+        "url": "https://www.largus.fr/forum-auto/tutoriels-et-topics-de-reference/tuto-preconisations-changement-courroies-de-distribution/243826.html"
+      },
+      {
+        "titulo": "AutoHints – Opel A20DTH: motor de correa",
+        "url": "https://www.autohints.com/fiat-a20dth-2l-160hp-inline-4-cylinder-engine-11624"
+      }
+    ]
   }
 ]

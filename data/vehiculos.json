@@ -38,7 +38,8 @@
       ]},
       { "modelo": "C4", "generaciones": [
         { "nombre": "C4 I", "anios": "2004-2010", "motores": [
-          { "nombre": "1.6 HDi 90 / 110 CV", "motor": "psa-1-6-hdi-dv6" }
+          { "nombre": "1.6 HDi 90 / 110 CV", "motor": "psa-1-6-hdi-dv6" },
+          { "nombre": "2.0 HDi 136 CV", "motor": "psa-2-0-hdi-dw10" }
         ]},
         { "nombre": "C4 II", "anios": "2010-2018", "motores": [
           { "nombre": "1.6 HDi / e-HDi 90-115 CV", "motor": "psa-1-6-hdi-dv6" },
@@ -134,9 +135,19 @@
   {
     "marca": "Opel",
     "modelos": [
+      { "modelo": "Astra", "generaciones": [
+        { "nombre": "Astra J", "anios": "2009-2015", "motores": [
+          { "nombre": "2.0 CDTI 160 CV (desde 2010)", "motor": "opel-2-0-cdti-a20dth" }
+        ]}
+      ]},
       { "modelo": "Corsa", "generaciones": [
         { "nombre": "Corsa F", "anios": "2019-2022", "motores": [
           { "nombre": "1.2 75 / 100 / 130 CV", "motor": "stellantis-1-2-puretech" }
+        ]}
+      ]},
+      { "modelo": "Insignia", "generaciones": [
+        { "nombre": "Insignia A", "anios": "2008-2017", "motores": [
+          { "nombre": "2.0 CDTI 160 CV (2008-2013)", "motor": "opel-2-0-cdti-a20dth" }
         ]}
       ]}
     ]
@@ -162,7 +173,8 @@
       ]},
       { "modelo": "307", "generaciones": [
         { "nombre": "307", "anios": "2004-2008", "motores": [
-          { "nombre": "1.6 HDi 90 / 110 CV", "motor": "psa-1-6-hdi-dv6" }
+          { "nombre": "1.6 HDi 90 / 110 CV", "motor": "psa-1-6-hdi-dv6" },
+          { "nombre": "2.0 HDi 136 CV", "motor": "psa-2-0-hdi-dw10" }
         ]}
       ]},
       { "modelo": "308", "generaciones": [
@@ -177,6 +189,11 @@
       { "modelo": "3008", "generaciones": [
         { "nombre": "3008 II", "anios": "2016-2022", "motores": [
           { "nombre": "1.2 PureTech 130 CV", "motor": "stellantis-1-2-puretech" }
+        ]}
+      ]},
+      { "modelo": "407", "generaciones": [
+        { "nombre": "407", "anios": "2004-2010", "motores": [
+          { "nombre": "2.0 HDi 136 CV", "motor": "psa-2-0-hdi-dw10" }
         ]}
       ]},
       { "modelo": "Partner", "generaciones": [

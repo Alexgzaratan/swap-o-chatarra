@@ -58,12 +58,26 @@
     "modelo": "Serie 1",
     "generaciones": [
      {
+      "nombre": "Serie 1 E87 (restyling)",
+      "anios": "2007-2011",
+      "motores": [
+       {
+        "nombre": "118d 143 CV",
+        "repro": "bmw-118d-143-n47"
+       }
+      ]
+     },
+     {
       "nombre": "Serie 1 F20",
       "anios": "2011-2015",
       "motores": [
        {
         "nombre": "120d 184 CV",
         "repro": "bmw-320d-184-n47"
+       },
+       {
+        "nombre": "118d 143 CV",
+        "repro": "bmw-118d-143-n47"
        }
       ]
      }
@@ -79,6 +93,10 @@
        {
         "nombre": "320d 184 CV",
         "repro": "bmw-320d-184-n47"
+       },
+       {
+        "nombre": "330d 258 CV",
+        "repro": "bmw-330d-258-n57"
        }
       ]
      }
@@ -144,6 +162,10 @@
        {
         "nombre": "1.6 HDi 110 CV",
         "repro": "psa-1-6-hdi-110"
+       },
+       {
+        "nombre": "2.0 HDi 136 CV",
+        "repro": "psa-2-0-hdi-136"
        }
       ]
      },
@@ -303,6 +325,21 @@
   "marca": "Fiat",
   "modelos": [
    {
+    "modelo": "500",
+    "generaciones": [
+     {
+      "nombre": "500 (312)",
+      "anios": "2007-2015",
+      "motores": [
+       {
+        "nombre": "1.3 Multijet 95 CV (desde 2010)",
+        "repro": "fiat-1-3-multijet-95"
+       }
+      ]
+     }
+    ]
+   },
+   {
     "modelo": "500X",
     "generaciones": [
      {
@@ -342,6 +379,10 @@
        {
         "nombre": "1.6 Multijet 120 CV",
         "repro": "fiat-1-6-multijet-120"
+       },
+       {
+        "nombre": "1.3 Multijet 95 CV",
+        "repro": "fiat-1-3-multijet-95"
        }
       ]
      }
@@ -381,6 +422,10 @@
        {
         "nombre": "1.6 TDCi 115 CV",
         "repro": "ford-1-6-tdci-115"
+       },
+       {
+        "nombre": "1.5 TDCi 120 CV (desde 2015)",
+        "repro": "ford-1-5-tdci-120"
        }
       ]
      }
@@ -440,6 +485,10 @@
        {
         "nombre": "1.6 TDCi 115 CV (hasta 2015)",
         "repro": "ford-1-6-tdci-115"
+       },
+       {
+        "nombre": "1.5 TDCi 120 CV (desde 2015)",
+        "repro": "ford-1-5-tdci-120"
        }
       ]
      },
@@ -469,6 +518,41 @@
        {
         "nombre": "1.5 EcoBlue 120 CV",
         "repro": "ford-1-5-ecoblue-120"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "marca": "Hyundai",
+  "modelos": [
+   {
+    "modelo": "Kona",
+    "generaciones": [
+     {
+      "nombre": "Kona I",
+      "anios": "2017-2023",
+      "motores": [
+       {
+        "nombre": "1.6 CRDi 136 CV",
+        "repro": "hyundai-1-6-crdi-136"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "modelo": "Tucson",
+    "generaciones": [
+     {
+      "nombre": "Tucson III (restyling)",
+      "anios": "2018-2020",
+      "motores": [
+       {
+        "nombre": "1.6 CRDi 136 CV",
+        "repro": "hyundai-1-6-crdi-136"
        }
       ]
      }
@@ -598,6 +682,10 @@
        {
         "nombre": "1.6 CDTI 136 CV",
         "repro": "opel-1-6-cdti-136"
+       },
+       {
+        "nombre": "1.7 CDTI 110 CV",
+        "repro": "opel-1-7-cdti-110"
        }
       ]
      },
@@ -626,6 +714,16 @@
    {
     "modelo": "Insignia",
     "generaciones": [
+     {
+      "nombre": "Insignia A (2008-2013)",
+      "anios": "2008-2013",
+      "motores": [
+       {
+        "nombre": "2.0 CDTI 160 CV",
+        "repro": "opel-2-0-cdti-160"
+       }
+      ]
+     },
      {
       "nombre": "Insignia A",
       "anios": "2015-2017",
@@ -760,6 +858,10 @@
        {
         "nombre": "1.6 HDi 110 CV",
         "repro": "psa-1-6-hdi-110"
+       },
+       {
+        "nombre": "2.0 HDi 136 CV",
+        "repro": "psa-2-0-hdi-136"
        }
       ]
      }
@@ -838,6 +940,21 @@
        {
         "nombre": "2.0 BlueHDi 150 CV (2016-2018)",
         "repro": "psa-2-0-bluehdi-150"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "modelo": "407",
+    "generaciones": [
+     {
+      "nombre": "407",
+      "anios": "2004-2010",
+      "motores": [
+       {
+        "nombre": "2.0 HDi 136 CV",
+        "repro": "psa-2-0-hdi-136"
        }
       ]
      }
@@ -1018,6 +1135,10 @@
        {
         "nombre": "1.6 dCi 130 CV (desde 2012)",
         "repro": "renault-1-6-dci-130"
+       },
+       {
+        "nombre": "1.2 TCe 130 CV (desde 2013)",
+        "repro": "renault-1-2-tce-130"
        }
       ]
      },
@@ -1057,6 +1178,10 @@
        {
         "nombre": "1.6 dCi 130 CV (desde 2013)",
         "repro": "renault-1-6-dci-130"
+       },
+       {
+        "nombre": "1.2 TCe 130 CV (desde 2012)",
+        "repro": "renault-1-2-tce-130"
        }
       ]
      }
@@ -1131,6 +1256,10 @@
        {
         "nombre": "1.0 TSI 115 CV",
         "repro": "vw-1-0-tsi-115"
+       },
+       {
+        "nombre": "1.0 TSI 95 CV",
+        "repro": "vw-1-0-tsi-95"
        }
       ]
      }
@@ -1200,6 +1329,10 @@
        {
         "nombre": "1.5 TSI 150 CV",
         "repro": "vw-1-5-tsi-150"
+       },
+       {
+        "nombre": "1.5 TSI 130 CV",
+        "repro": "vw-1-5-tsi-130"
        }
       ]
      }
@@ -1289,6 +1422,41 @@
   ]
  },
  {
+  "marca": "Toyota",
+  "modelos": [
+   {
+    "modelo": "Auris",
+    "generaciones": [
+     {
+      "nombre": "Auris I",
+      "anios": "2006-2012",
+      "motores": [
+       {
+        "nombre": "2.0 D-4D 126 CV",
+        "repro": "toyota-2-0-d-4d-126"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "modelo": "Avensis",
+    "generaciones": [
+     {
+      "nombre": "Avensis II (T25)",
+      "anios": "2003-2008",
+      "motores": [
+       {
+        "nombre": "2.0 D-4D 126 CV (desde 2006)",
+        "repro": "toyota-2-0-d-4d-126"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "marca": "Volkswagen",
   "modelos": [
    {
@@ -1301,6 +1469,14 @@
        {
         "nombre": "1.9 TDI 130 CV",
         "repro": "vw-1-9-tdi-130"
+       },
+       {
+        "nombre": "1.9 TDI 90 CV",
+        "repro": "vw-1-9-tdi-90"
+       },
+       {
+        "nombre": "1.9 TDI 115 CV",
+        "repro": "vw-1-9-tdi-115"
        }
       ]
      }
@@ -1316,6 +1492,14 @@
        {
         "nombre": "1.9 TDI 130 CV",
         "repro": "vw-1-9-tdi-130"
+       },
+       {
+        "nombre": "1.9 TDI 90 CV",
+        "repro": "vw-1-9-tdi-90"
+       },
+       {
+        "nombre": "1.9 TDI 115 CV",
+        "repro": "vw-1-9-tdi-115"
        }
       ]
      },
@@ -1370,6 +1554,20 @@
        {
         "nombre": "2.0 TDI 184 CV (GTD)",
         "repro": "vw-2-0-tdi-184"
+       },
+       {
+        "nombre": "1.6 TDI 110 CV",
+        "repro": "vw-1-6-tdi-110"
+       }
+      ]
+     },
+     {
+      "nombre": "Golf VIII",
+      "anios": "2020-2024",
+      "motores": [
+       {
+        "nombre": "1.5 TSI 130 CV",
+        "repro": "vw-1-5-tsi-130"
        }
       ]
      }
@@ -1440,6 +1638,10 @@
        {
         "nombre": "1.0 TSI 115 CV",
         "repro": "vw-1-0-tsi-115"
+       },
+       {
+        "nombre": "1.0 TSI 95 CV",
+        "repro": "vw-1-0-tsi-95"
        }
       ]
      }
