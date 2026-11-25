@@ -270,5 +270,82 @@
         "url": "https://www.autohints.com/fiat-a20dth-2l-160hp-inline-4-cylinder-engine-11624"
       }
     ]
+  },
+  {
+    "slug": "ford-1-5-tdci",
+    "nombre": "1.5 TDCi",
+    "marca": "Ford",
+    "codigos": "Duratorq 1.5 TDCi (derivado del DV6)",
+    "anios": "2014-2020",
+    "coches": "Focus III, C-Max II, Fiesta, B-Max, Kuga II",
+    "tipo": "Correa seca",
+    "km": 180000,
+    "anos": 10,
+    "km_severo": null,
+    "nota": "Ford pide el cambio cada 180.000 km o 10 años en Fiesta, B-Max y Focus. En el Kuga el plan da 200.000 km, pero aquí usamos la cifra más corta. Si el coche hace sobre todo trayectos cortos, adelántalo.",
+    "fuentes": [
+      {
+        "titulo": "Haynes – Plan de mantenimiento Ford B-Max 2012-2017",
+        "url": "https://uk.haynes.com/pages/maintenance-plans-car-ford-b-max-2012-2017"
+      },
+      {
+        "titulo": "Haynes – Plan de mantenimiento Ford Kuga 2013-2020",
+        "url": "https://uk.haynes.com/pages/maintenance-plans-car-ford-kuga-2013-2020"
+      },
+      {
+        "titulo": "CompleteCar.ie – Ford Focus Mk3: intervalo de la correa",
+        "url": "https://www.completecar.ie/used-car-reviews/review/10041/Ford-Focus-Mk3-2011-2018-used-car-buying-guide/servicing-timing-belt-interval.html"
+      }
+    ]
+  },
+  {
+    "slug": "renault-1-6-16v-k4m",
+    "nombre": "1.6 16V (K4M)",
+    "marca": "Renault / Dacia",
+    "codigos": "K4M",
+    "anios": "2002-2016",
+    "coches": "Renault Mégane II y III, Clio III; Dacia Duster I",
+    "tipo": "Correa seca",
+    "km": 120000,
+    "anos": 5,
+    "km_severo": null,
+    "nota": "Renault indica 120.000 km. El límite de tiempo era de 5 años en los primeros Mégane II y de 6 años después; usamos 5 años para ir del lado seguro. Cambia también rodillos y tensor.",
+    "fuentes": [
+      {
+        "titulo": "Haynes – Plan de mantenimiento Renault Mégane II",
+        "url": "https://uk.haynes.com/pages/maintenance-plans-car-renault-megane-ii-2002-2010"
+      },
+      {
+        "titulo": "Haynes – Plan de mantenimiento Renault Mégane III",
+        "url": "https://uk.haynes.com/pages/maintenance-plans-car-renault-megane-iii-2008-2017"
+      },
+      {
+        "titulo": "Haynes – Plan de mantenimiento Dacia Duster I",
+        "url": "https://uk.haynes.com/pages/maintenance-plans-car-dacia-duster-i-2010-2018"
+      }
+    ]
+  },
+  {
+    "slug": "opel-1-7-cdti",
+    "nombre": "1.7 CDTI",
+    "marca": "Opel",
+    "codigos": "A17DT (A17DTJ, A17DTR, A17DTS…)",
+    "anios": "2009-2017",
+    "coches": "Astra J, Meriva B",
+    "tipo": "Correa seca",
+    "km": 150000,
+    "anos": 6,
+    "km_severo": null,
+    "nota": "Opel pide el cambio cada 150.000 km o 6 años, lo que llegue antes. Hasta 2010 el plan permitía 10 años, pero desde 2011 son 6 años para todos los A17DT.",
+    "fuentes": [
+      {
+        "titulo": "Haynes – Plan de mantenimiento Opel Astra J",
+        "url": "https://uk.haynes.com/de/pages/maintenance-plans-car-opel-astra-j-2010-2017"
+      },
+      {
+        "titulo": "CompleteCar.ie – Cuándo cambiar la correa del Opel Astra",
+        "url": "https://www.completecar.ie/askusanything/question/13067/When-to-change-an-Opel-Astras-timing-belt"
+      }
+    ]
   }
 ]

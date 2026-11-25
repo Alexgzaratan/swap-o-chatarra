@@ -53,7 +53,8 @@
     "modelos": [
       { "modelo": "Duster", "generaciones": [
         { "nombre": "Duster I", "anios": "2010-2018", "motores": [
-          { "nombre": "1.5 dCi 90 / 110 CV", "motor": "renault-1-5-dci-k9k" }
+          { "nombre": "1.5 dCi 90 / 110 CV", "motor": "renault-1-5-dci-k9k" },
+          { "nombre": "1.6 16V 105 / 115 CV", "motor": "renault-1-6-16v-k4m" }
         ]}
       ]},
       { "modelo": "Sandero", "generaciones": [
@@ -91,12 +92,14 @@
     "modelos": [
       { "modelo": "B-Max", "generaciones": [
         { "nombre": "B-Max", "anios": "2012-2017", "motores": [
-          { "nombre": "1.0 EcoBoost 100 / 125 CV", "motor": "ford-1-0-ecoboost" }
+          { "nombre": "1.0 EcoBoost 100 / 125 CV", "motor": "ford-1-0-ecoboost" },
+          { "nombre": "1.5 TDCi 75 / 95 CV", "motor": "ford-1-5-tdci" }
         ]}
       ]},
       { "modelo": "C-Max", "generaciones": [
         { "nombre": "C-Max II", "anios": "2012-2019", "motores": [
-          { "nombre": "1.0 EcoBoost 100 / 125 CV", "motor": "ford-1-0-ecoboost" }
+          { "nombre": "1.0 EcoBoost 100 / 125 CV", "motor": "ford-1-0-ecoboost" },
+          { "nombre": "1.5 TDCi 95 / 120 CV (desde 2015)", "motor": "ford-1-5-tdci" }
         ]}
       ]},
       { "modelo": "EcoSport", "generaciones": [
@@ -106,15 +109,23 @@
       ]},
       { "modelo": "Fiesta", "generaciones": [
         { "nombre": "Fiesta VI (restyling)", "anios": "2012-2017", "motores": [
-          { "nombre": "1.0 EcoBoost 100 / 125 / 140 CV", "motor": "ford-1-0-ecoboost" }
+          { "nombre": "1.0 EcoBoost 100 / 125 / 140 CV", "motor": "ford-1-0-ecoboost" },
+          { "nombre": "1.5 TDCi 75 / 95 CV", "motor": "ford-1-5-tdci" }
         ]},
         { "nombre": "Fiesta VII", "anios": "2017-2019", "motores": [
-          { "nombre": "1.0 EcoBoost 100 / 125 / 140 CV", "motor": "ford-1-0-ecoboost" }
+          { "nombre": "1.0 EcoBoost 100 / 125 / 140 CV", "motor": "ford-1-0-ecoboost" },
+          { "nombre": "1.5 TDCi 85 CV (hasta 2020)", "motor": "ford-1-5-tdci" }
         ]}
       ]},
       { "modelo": "Focus", "generaciones": [
         { "nombre": "Focus III", "anios": "2012-2018", "motores": [
-          { "nombre": "1.0 EcoBoost 100 / 125 CV", "motor": "ford-1-0-ecoboost" }
+          { "nombre": "1.0 EcoBoost 100 / 125 CV", "motor": "ford-1-0-ecoboost" },
+          { "nombre": "1.5 TDCi 95 / 105 / 120 CV (desde 2014)", "motor": "ford-1-5-tdci" }
+        ]}
+      ]},
+      { "modelo": "Kuga", "generaciones": [
+        { "nombre": "Kuga II", "anios": "2013-2019", "motores": [
+          { "nombre": "1.5 TDCi 120 CV (desde 2016)", "motor": "ford-1-5-tdci" }
         ]}
       ]}
     ]
@@ -137,7 +148,8 @@
     "modelos": [
       { "modelo": "Astra", "generaciones": [
         { "nombre": "Astra J", "anios": "2009-2015", "motores": [
-          { "nombre": "2.0 CDTI 160 CV (desde 2010)", "motor": "opel-2-0-cdti-a20dth" }
+          { "nombre": "2.0 CDTI 160 CV (desde 2010)", "motor": "opel-2-0-cdti-a20dth" },
+          { "nombre": "1.7 CDTI 110 / 125 / 130 CV", "motor": "opel-1-7-cdti" }
         ]}
       ]},
       { "modelo": "Corsa", "generaciones": [
@@ -148,6 +160,11 @@
       { "modelo": "Insignia", "generaciones": [
         { "nombre": "Insignia A", "anios": "2008-2017", "motores": [
           { "nombre": "2.0 CDTI 160 CV (2008-2013)", "motor": "opel-2-0-cdti-a20dth" }
+        ]}
+      ]},
+      { "modelo": "Meriva", "generaciones": [
+        { "nombre": "Meriva B", "anios": "2010-2017", "motores": [
+          { "nombre": "1.7 CDTI 100 / 110 / 130 CV", "motor": "opel-1-7-cdti" }
         ]}
       ]}
     ]
@@ -213,15 +230,20 @@
       ]},
       { "modelo": "Clio", "generaciones": [
         { "nombre": "Clio III", "anios": "2008-2012", "motores": [
-          { "nombre": "1.5 dCi 75 / 85 / 105 CV", "motor": "renault-1-5-dci-k9k" }
+          { "nombre": "1.5 dCi 75 / 85 / 105 CV", "motor": "renault-1-5-dci-k9k" },
+          { "nombre": "1.6 16V 110 / 112 CV", "motor": "renault-1-6-16v-k4m" }
         ]},
         { "nombre": "Clio IV", "anios": "2012-2019", "motores": [
           { "nombre": "1.5 dCi 75 / 90 / 110 CV", "motor": "renault-1-5-dci-k9k" }
         ]}
       ]},
       { "modelo": "Mégane", "generaciones": [
+        { "nombre": "Mégane II", "anios": "2002-2009", "motores": [
+          { "nombre": "1.6 16V 110 / 115 CV", "motor": "renault-1-6-16v-k4m" }
+        ]},
         { "nombre": "Mégane III", "anios": "2008-2016", "motores": [
-          { "nombre": "1.5 dCi 85 / 90 / 105 / 110 CV", "motor": "renault-1-5-dci-k9k" }
+          { "nombre": "1.5 dCi 85 / 90 / 105 / 110 CV", "motor": "renault-1-5-dci-k9k" },
+          { "nombre": "1.6 16V 100 / 110 CV", "motor": "renault-1-6-16v-k4m" }
         ]}
       ]},
       { "modelo": "Scénic", "generaciones": [

@@ -34,6 +34,10 @@
        {
         "nombre": "1.6 TDI 105 CV (desde 2009)",
         "repro": "vw-1-6-tdi-105"
+       },
+       {
+        "nombre": "2.0 TDI 170 CV (2006-2008)",
+        "repro": "vw-2-0-tdi-170-pd"
        }
       ]
      },
@@ -64,6 +68,10 @@
        {
         "nombre": "118d 143 CV",
         "repro": "bmw-118d-143-n47"
+       },
+       {
+        "nombre": "120d 177 CV",
+        "repro": "bmw-120d-177-n47"
        }
       ]
      },
@@ -87,6 +95,16 @@
     "modelo": "Serie 3",
     "generaciones": [
      {
+      "nombre": "Serie 3 E90 / E91 (restyling)",
+      "anios": "2008-2012",
+      "motores": [
+       {
+        "nombre": "320d 177 CV (hasta 2010)",
+        "repro": "bmw-120d-177-n47"
+       }
+      ]
+     },
+     {
       "nombre": "Serie 3 F30 / F31",
       "anios": "2012-2015",
       "motores": [
@@ -97,6 +115,10 @@
        {
         "nombre": "330d 258 CV",
         "repro": "bmw-330d-258-n57"
+       },
+       {
+        "nombre": "320d 190 CV (desde 2015)",
+        "repro": "bmw-320d-190-b47"
        }
       ]
      }
@@ -112,6 +134,55 @@
        {
         "nombre": "420d 184 CV",
         "repro": "bmw-320d-184-n47"
+       },
+       {
+        "nombre": "420d 190 CV (desde 2017)",
+        "repro": "bmw-320d-190-b47"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "modelo": "Serie 5",
+    "generaciones": [
+     {
+      "nombre": "Serie 5 F10 / F11",
+      "anios": "2010-2017",
+      "motores": [
+       {
+        "nombre": "520d 184 CV (hasta 2014)",
+        "repro": "bmw-520d-184-n47"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "modelo": "X1",
+    "generaciones": [
+     {
+      "nombre": "X1 E84",
+      "anios": "2009-2015",
+      "motores": [
+       {
+        "nombre": "20d 177 CV (hasta 2012)",
+        "repro": "bmw-120d-177-n47"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "modelo": "X3",
+    "generaciones": [
+     {
+      "nombre": "X3 F25",
+      "anios": "2010-2017",
+      "motores": [
+       {
+        "nombre": "xDrive20d 184 CV (hasta 2014)",
+        "repro": "bmw-520d-184-n47"
        }
       ]
      }
@@ -132,6 +203,10 @@
        {
         "nombre": "1.6 HDi 110 CV",
         "repro": "psa-1-6-hdi-110"
+       },
+       {
+        "nombre": "1.6 HDi 90 CV (2008-2010)",
+        "repro": "psa-1-6-hdi-90"
        }
       ]
      }
@@ -147,6 +222,10 @@
        {
         "nombre": "1.2 PureTech 110 CV",
         "repro": "psa-1-2-puretech-110"
+       },
+       {
+        "nombre": "1.5 BlueHDi 102 CV (2018-2020)",
+        "repro": "psa-1-5-bluehdi-100"
        }
       ]
      }
@@ -166,6 +245,10 @@
        {
         "nombre": "2.0 HDi 136 CV",
         "repro": "psa-2-0-hdi-136"
+       },
+       {
+        "nombre": "1.6 HDi 90 CV (desde 2008)",
+        "repro": "psa-1-6-hdi-90"
        }
       ]
      },
@@ -274,6 +357,16 @@
        {
         "nombre": "1.5 dCi 90 CV",
         "repro": "renault-1-5-dci-90"
+       }
+      ]
+     },
+     {
+      "nombre": "Duster II",
+      "anios": "2018-2024",
+      "motores": [
+       {
+        "nombre": "1.5 Blue dCi 95 CV (2018-2019)",
+        "repro": "renault-1-5-blue-dci-95"
        }
       ]
      },
@@ -489,6 +582,10 @@
        {
         "nombre": "1.5 TDCi 120 CV (desde 2015)",
         "repro": "ford-1-5-tdci-120"
+       },
+       {
+        "nombre": "2.0 TDCi 150 CV (desde 2014)",
+        "repro": "ford-2-0-tdci-150"
        }
       ]
      },
@@ -512,6 +609,16 @@
     "modelo": "Kuga",
     "generaciones": [
      {
+      "nombre": "Kuga II",
+      "anios": "2013-2019",
+      "motores": [
+       {
+        "nombre": "2.0 TDCi 150 CV (desde 2014)",
+        "repro": "ford-2-0-tdci-150"
+       }
+      ]
+     },
+     {
       "nombre": "Kuga III",
       "anios": "2019-2022",
       "motores": [
@@ -528,6 +635,21 @@
  {
   "marca": "Hyundai",
   "modelos": [
+   {
+    "modelo": "i30",
+    "generaciones": [
+     {
+      "nombre": "i30 III",
+      "anios": "2017-2024",
+      "motores": [
+       {
+        "nombre": "1.6 CRDi 115 CV (2019-2020)",
+        "repro": "kia-1-6-crdi-115"
+       }
+      ]
+     }
+    ]
+   },
    {
     "modelo": "Kona",
     "generaciones": [
@@ -553,6 +675,45 @@
        {
         "nombre": "1.6 CRDi 136 CV",
         "repro": "hyundai-1-6-crdi-136"
+       },
+       {
+        "nombre": "1.6 CRDi 115 CV (2018-2019)",
+        "repro": "kia-1-6-crdi-115"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "marca": "Kia",
+  "modelos": [
+   {
+    "modelo": "Ceed",
+    "generaciones": [
+     {
+      "nombre": "Ceed III",
+      "anios": "2018-2024",
+      "motores": [
+       {
+        "nombre": "1.6 CRDi 115 CV (2018-2020)",
+        "repro": "kia-1-6-crdi-115"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "modelo": "Sportage",
+    "generaciones": [
+     {
+      "nombre": "Sportage IV (restyling)",
+      "anios": "2018-2021",
+      "motores": [
+       {
+        "nombre": "1.6 CRDi 115 CV (2018-2020)",
+        "repro": "kia-1-6-crdi-115"
        }
       ]
      }
@@ -583,6 +744,10 @@
        {
         "nombre": "C 220 d 170 CV",
         "repro": "mercedes-c220d-170"
+       },
+       {
+        "nombre": "C 220 d 194 CV (desde 2018)",
+        "repro": "mercedes-220d-194-om654"
        }
       ]
      }
@@ -600,6 +765,16 @@
         "repro": "mercedes-c220-cdi-170"
        }
       ]
+     },
+     {
+      "nombre": "Clase E W213",
+      "anios": "2016-2023",
+      "motores": [
+       {
+        "nombre": "E 220 d 194 CV (hasta 2021)",
+        "repro": "mercedes-220d-194-om654"
+       }
+      ]
      }
     ]
    },
@@ -613,6 +788,10 @@
        {
         "nombre": "GLC 220 d 170 CV",
         "repro": "mercedes-c220d-170"
+       },
+       {
+        "nombre": "GLC 220 d 194 CV (desde 2019)",
+        "repro": "mercedes-220d-194-om654"
        }
       ]
      }
@@ -647,6 +826,10 @@
        {
         "nombre": "1.6 dCi 130 CV (2017-2018)",
         "repro": "renault-1-6-dci-130"
+       },
+       {
+        "nombre": "1.3 DIG-T 160 CV (desde 2018)",
+        "repro": "renault-1-3-tce-160"
        }
       ]
      }
@@ -686,6 +869,10 @@
        {
         "nombre": "1.7 CDTI 110 CV",
         "repro": "opel-1-7-cdti-110"
+       },
+       {
+        "nombre": "1.6 CDTI 110 CV (desde 2014)",
+        "repro": "opel-1-6-cdti-110"
        }
       ]
      },
@@ -696,6 +883,10 @@
        {
         "nombre": "1.6 CDTI 136 CV",
         "repro": "opel-1-6-cdti-136"
+       },
+       {
+        "nombre": "1.6 CDTI 110 CV (hasta 2018)",
+        "repro": "opel-1-6-cdti-110"
        }
       ]
      },
@@ -706,6 +897,31 @@
        {
         "nombre": "1.5 Diesel 130 CV",
         "repro": "psa-1-5-bluehdi-130"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "modelo": "Corsa",
+    "generaciones": [
+     {
+      "nombre": "Corsa D",
+      "anios": "2006-2014",
+      "motores": [
+       {
+        "nombre": "1.3 CDTI 95 CV (desde 2011)",
+        "repro": "opel-1-3-cdti-95"
+       }
+      ]
+     },
+     {
+      "nombre": "Corsa E",
+      "anios": "2014-2019",
+      "motores": [
+       {
+        "nombre": "1.3 CDTI 95 CV (2015-2018)",
+        "repro": "opel-1-3-cdti-95"
        }
       ]
      }
@@ -737,6 +953,25 @@
     ]
    },
    {
+    "modelo": "Meriva",
+    "generaciones": [
+     {
+      "nombre": "Meriva B",
+      "anios": "2010-2017",
+      "motores": [
+       {
+        "nombre": "1.6 CDTI 110 CV (desde 2014)",
+        "repro": "opel-1-6-cdti-110"
+       },
+       {
+        "nombre": "1.3 CDTI 95 CV (2011-2014)",
+        "repro": "opel-1-3-cdti-95"
+       }
+      ]
+     }
+    ]
+   },
+   {
     "modelo": "Mokka X",
     "generaciones": [
      {
@@ -746,6 +981,10 @@
        {
         "nombre": "1.6 CDTI 136 CV",
         "repro": "opel-1-6-cdti-136"
+       },
+       {
+        "nombre": "1.6 CDTI 110 CV (hasta 2018)",
+        "repro": "opel-1-6-cdti-110"
        }
       ]
      }
@@ -781,6 +1020,10 @@
        {
         "nombre": "1.6 HDi 110 CV",
         "repro": "psa-1-6-hdi-110"
+       },
+       {
+        "nombre": "1.6 HDi 90 CV",
+        "repro": "psa-1-6-hdi-90"
        }
       ]
      }
@@ -810,6 +1053,10 @@
        {
         "nombre": "1.2 PureTech 130 CV",
         "repro": "psa-1-2-puretech-130"
+       },
+       {
+        "nombre": "1.5 BlueHDi 100 CV",
+        "repro": "psa-1-5-bluehdi-100"
        }
       ]
      }
@@ -843,6 +1090,10 @@
        {
         "nombre": "1.5 BlueHDi 130 CV",
         "repro": "psa-1-5-bluehdi-130"
+       },
+       {
+        "nombre": "1.5 BlueHDi 100 CV (2019-2020)",
+        "repro": "psa-1-5-bluehdi-100"
        }
       ]
      }
@@ -877,6 +1128,10 @@
        {
         "nombre": "1.6 HDi 110 CV",
         "repro": "psa-1-6-hdi-110"
+       },
+       {
+        "nombre": "1.6 HDi 90 CV (2007-2010)",
+        "repro": "psa-1-6-hdi-90"
        }
       ]
      },
@@ -1043,6 +1298,10 @@
        {
         "nombre": "1.3 TCe 140 CV EDC (2020-2022)",
         "repro": "renault-1-3-tce-140"
+       },
+       {
+        "nombre": "1.5 Blue dCi 95 CV (2019-2020)",
+        "repro": "renault-1-5-blue-dci-95"
        }
       ]
      }
@@ -1112,6 +1371,10 @@
        {
         "nombre": "1.3 TCe 140 CV",
         "repro": "renault-1-3-tce-140"
+       },
+       {
+        "nombre": "1.3 TCe 160 CV",
+        "repro": "renault-1-3-tce-160"
        }
       ]
      }
@@ -1149,6 +1412,14 @@
        {
         "nombre": "1.5 Blue dCi 115 CV",
         "repro": "renault-1-5-blue-dci-115"
+       },
+       {
+        "nombre": "1.5 Blue dCi 95 CV (desde 2018)",
+        "repro": "renault-1-5-blue-dci-95"
+       },
+       {
+        "nombre": "1.3 TCe 160 CV (desde 2018)",
+        "repro": "renault-1-3-tce-160"
        }
       ]
      },
@@ -1159,6 +1430,10 @@
        {
         "nombre": "1.3 TCe 140 CV",
         "repro": "renault-1-3-tce-140"
+       },
+       {
+        "nombre": "1.3 TCe 160 CV EDC",
+        "repro": "renault-1-3-tce-160"
        }
       ]
      }
@@ -1217,6 +1492,10 @@
        {
         "nombre": "1.0 TSI 115 CV",
         "repro": "vw-1-0-tsi-115"
+       },
+       {
+        "nombre": "1.0 TSI 110 CV (desde 2021)",
+        "repro": "vw-1-0-tsi-110"
        }
       ]
      }
@@ -1246,6 +1525,10 @@
        {
         "nombre": "1.6 TDI 105 CV",
         "repro": "vw-1-6-tdi-105"
+       },
+       {
+        "nombre": "1.2 TSI 105 CV (2010-2015)",
+        "repro": "vw-1-2-tsi-105"
        }
       ]
      },
@@ -1260,6 +1543,10 @@
        {
         "nombre": "1.0 TSI 95 CV",
         "repro": "vw-1-0-tsi-95"
+       },
+       {
+        "nombre": "1.0 TSI 110 CV (desde 2021)",
+        "repro": "vw-1-0-tsi-110"
        }
       ]
      }
@@ -1297,6 +1584,14 @@
        {
         "nombre": "1.6 TDI 105 CV (desde 2010)",
         "repro": "vw-1-6-tdi-105"
+       },
+       {
+        "nombre": "2.0 TDI 170 CV (2006-2009)",
+        "repro": "vw-2-0-tdi-170-pd"
+       },
+       {
+        "nombre": "1.2 TSI 105 CV (desde 2010)",
+        "repro": "vw-1-2-tsi-105"
        }
       ]
      },
@@ -1333,6 +1628,14 @@
        {
         "nombre": "1.5 TSI 130 CV",
         "repro": "vw-1-5-tsi-130"
+       },
+       {
+        "nombre": "2.0 TDI 115 CV",
+        "repro": "vw-2-0-tdi-115"
+       },
+       {
+        "nombre": "1.0 TSI 110 CV",
+        "repro": "vw-1-0-tsi-110"
        }
       ]
      }
@@ -1386,6 +1689,10 @@
        {
         "nombre": "2.0 TDI 140 CV common rail (desde 2009)",
         "repro": "vw-2-0-tdi-cr-140"
+       },
+       {
+        "nombre": "2.0 TDI 170 CV RS (2006-2008)",
+        "repro": "vw-2-0-tdi-170-pd"
        }
       ]
      },
@@ -1414,6 +1721,10 @@
        {
         "nombre": "1.5 TSI 150 CV",
         "repro": "vw-1-5-tsi-150"
+       },
+       {
+        "nombre": "2.0 TDI 115 CV",
+        "repro": "vw-2-0-tdi-115"
        }
       ]
      }
@@ -1434,6 +1745,10 @@
        {
         "nombre": "2.0 D-4D 126 CV",
         "repro": "toyota-2-0-d-4d-126"
+       },
+       {
+        "nombre": "1.4 D-4D 90 CV",
+        "repro": "toyota-1-4-d-4d-90"
        }
       ]
      }
@@ -1449,6 +1764,36 @@
        {
         "nombre": "2.0 D-4D 126 CV (desde 2006)",
         "repro": "toyota-2-0-d-4d-126"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "modelo": "Corolla",
+    "generaciones": [
+     {
+      "nombre": "Corolla (E12)",
+      "anios": "2002-2007",
+      "motores": [
+       {
+        "nombre": "1.4 D-4D 90 CV (2004-2006)",
+        "repro": "toyota-1-4-d-4d-90"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "modelo": "Yaris",
+    "generaciones": [
+     {
+      "nombre": "Yaris II",
+      "anios": "2005-2011",
+      "motores": [
+       {
+        "nombre": "1.4 D-4D 90 CV (2006-2009)",
+        "repro": "toyota-1-4-d-4d-90"
        }
       ]
      }
@@ -1514,6 +1859,10 @@
        {
         "nombre": "2.0 TDI 140 CV",
         "repro": "vw-2-0-tdi-140-pd"
+       },
+       {
+        "nombre": "2.0 TDI 170 CV (desde 2005)",
+        "repro": "vw-2-0-tdi-170-pd"
        }
       ]
      },
@@ -1528,6 +1877,10 @@
        {
         "nombre": "2.0 TDI 140 CV",
         "repro": "vw-2-0-tdi-cr-140"
+       },
+       {
+        "nombre": "1.2 TSI 105 CV (desde 2009)",
+        "repro": "vw-1-2-tsi-105"
        }
       ]
      },
@@ -1568,6 +1921,14 @@
        {
         "nombre": "1.5 TSI 130 CV",
         "repro": "vw-1-5-tsi-130"
+       },
+       {
+        "nombre": "2.0 TDI 115 CV",
+        "repro": "vw-2-0-tdi-115"
+       },
+       {
+        "nombre": "1.0 TSI 110 CV",
+        "repro": "vw-1-0-tsi-110"
        }
       ]
      }
@@ -1628,6 +1989,10 @@
        {
         "nombre": "1.6 TDI 105 CV",
         "repro": "vw-1-6-tdi-105"
+       },
+       {
+        "nombre": "1.2 TSI 105 CV (hasta 2014)",
+        "repro": "vw-1-2-tsi-105"
        }
       ]
      },

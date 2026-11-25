@@ -1164,7 +1164,7 @@
    329,
    350
   ],
-  "distribucion": null,
+  "distribucion": "ford-1-5-tdci",
   "nota": "Lleva filtro de partículas: la repro tiene que mantenerlo. Revisa el embrague si ya tiene muchos kilómetros.",
   "fuentes": [
    {
@@ -1195,7 +1195,7 @@
    350,
    360
   ],
-  "distribucion": null,
+  "distribucion": "opel-1-7-cdti",
   "nota": "Gana mucho en proporción porque de serie va muy limitado. Comprueba embrague y volante antes: es su punto débil.",
   "fuentes": [
    {
@@ -1457,6 +1457,533 @@
    {
     "titulo": "Torqit – Scénic III 1.2 TCe 130",
     "url": "https://torqit.file-service.com/account/en/specs-pages/renault/scenic/iii-2012-2016/12-tce-130hp"
+   }
+  ]
+ },
+ {
+  "slug": "vw-2-0-tdi-170-pd",
+  "nombre": "2.0 TDI 170 CV",
+  "marca": "Volkswagen / Seat / Skoda / Audi",
+  "tipo": "Diésel",
+  "codigos": "BMN",
+  "anios": "2005-2009",
+  "coches": "Golf V GT, León II FR, Octavia II RS, A3 8P",
+  "cv": 170,
+  "nm": 350,
+  "cv1": [
+   202,
+   205
+  ],
+  "nm1": [
+   420,
+   422
+  ],
+  "distribucion": null,
+  "nota": "Bomba-inyector con inyectores piezo. Revisa embrague y volante bimasa antes de reprogramar: con 170 CV de serie ya van justos.",
+  "fuentes": [
+   {
+    "titulo": "CSC Motors – León 1P 2.0 TDI 170",
+    "url": "https://www.cscmotors.com/remapping-stats/Seat/leon/1p-2005-2012/leon-2-0-tdi-170hp-5145"
+   },
+   {
+    "titulo": "Chiptuning Reseller – León II (1P) 2.0 TDI PPD 170",
+    "url": "https://chiptuningreseller.com/chip-tuning/cars/seat/leon/1p-2005-2012/20-tdi-ppd/19586"
+   }
+  ]
+ },
+ {
+  "slug": "vw-1-2-tsi-105",
+  "nombre": "1.2 TSI 105 CV",
+  "marca": "Volkswagen / Seat",
+  "tipo": "Gasolina",
+  "codigos": "CBZB",
+  "anios": "2009-2015",
+  "coches": "Golf VI, Polo 6R, Ibiza 6J, León II",
+  "cv": 105,
+  "nm": 175,
+  "cv1": [
+   130,
+   132
+  ],
+  "nm1": [
+   215,
+   217
+  ],
+  "distribucion": null,
+  "nota": "Motor de 8 válvulas con cadena de distribución. Si la cadena hace ruido al arrancar en frío, arréglala antes de pensar en reprogramar.",
+  "fuentes": [
+   {
+    "titulo": "CSC Motors – Ibiza 6J 1.2 TSI 105",
+    "url": "https://www.cscmotors.com/remapping-stats/Seat/ibiza/2008-2015-6j/ibiza-1-2-tsi-105hp-5089"
+   },
+   {
+    "titulo": "Chiptuning Reseller – Ibiza IV (6J) 1.2 TSI 105",
+    "url": "https://chiptuningreseller.com/chip-tuning/cars/seat/ibiza/6j-2008-2015/12-tsi/4585"
+   }
+  ]
+ },
+ {
+  "slug": "vw-2-0-tdi-115",
+  "nombre": "2.0 TDI 115 CV",
+  "marca": "Volkswagen / Seat / Skoda",
+  "tipo": "Diésel",
+  "codigos": "EA288 evo",
+  "anios": "2019-2024",
+  "coches": "Golf VIII, León IV, Octavia IV",
+  "cv": 115,
+  "nm": 300,
+  "cv1": [
+   185,
+   195
+  ],
+  "nm1": [
+   370,
+   430
+  ],
+  "distribucion": null,
+  "nota": "Comparte mecánica con el 2.0 TDI de 150 CV, por eso gana tanto. Con cambio DSG el par se queda en la parte baja del rango, y el AdBlue debe seguir funcionando.",
+  "fuentes": [
+   {
+    "titulo": "CSC Motors – León KL 2.0 TDI 115",
+    "url": "https://www.cscmotors.com/remapping-stats/Seat/leon/kl-2020/leon-2-0-tdi-115hp-8937"
+   },
+   {
+    "titulo": "ND Auto Repairs – León KL 2.0 TDI 115",
+    "url": "https://ndautorepairs.co.uk/remapping/seat-leon-kl-2020-2-0-tdi-115hp/"
+   }
+  ]
+ },
+ {
+  "slug": "vw-1-0-tsi-110",
+  "nombre": "1.0 TSI 110 CV",
+  "marca": "Volkswagen / Seat",
+  "tipo": "Gasolina",
+  "codigos": "EA211",
+  "anios": "2020-2024",
+  "coches": "Golf VIII, León IV, Ibiza V (6F), Arona",
+  "cv": 110,
+  "nm": 200,
+  "cv1": [
+   130,
+   135
+  ],
+  "nm1": [
+   240,
+   240
+  ],
+  "distribucion": null,
+  "nota": "Tres cilindros turbo con correa de distribución. La ganancia es moderada; usa gasolina de 98 si lo reprogramas.",
+  "fuentes": [
+   {
+    "titulo": "ND Auto Repairs – León KL 1.0 TSI 110",
+    "url": "https://ndautorepairs.co.uk/remapping/seat-leon-kl-2020-1-0-tsi-110hp/"
+   },
+   {
+    "titulo": "ByteFLASH – Arona 2021 1.0 TSI 110",
+    "url": "https://byteflash.co.uk/tuning-files/seat/arona/2021/1-0-tsi-110hp/"
+   }
+  ]
+ },
+ {
+  "slug": "psa-1-6-hdi-90",
+  "nombre": "1.6 HDi 90 CV",
+  "marca": "Peugeot / Citroën",
+  "tipo": "Diésel",
+  "codigos": "DV6TED4, DV6ATED4",
+  "anios": "2006-2013",
+  "coches": "Peugeot 207, 308 I; Citroën C4 I, Berlingo II",
+  "cv": 90,
+  "nm": 215,
+  "cv1": [
+   115,
+   117
+  ],
+  "nm1": [
+   260,
+   262
+  ],
+  "distribucion": "psa-1-6-hdi-dv6",
+  "nota": "Bloque DV6 con correa. Antes de reprogramar, revisa arandelas de inyectores y turbo, y que el filtro de partículas esté sano.",
+  "fuentes": [
+   {
+    "titulo": "Chiptuning Reseller – Peugeot 207 1.6 HDi 90",
+    "url": "https://chiptuningreseller.com/chip-tuning/cars/peugeot/207/2006-2015/16-hdi/3768"
+   },
+   {
+    "titulo": "ND Auto Repairs – Peugeot 207 1.6 HDi 90",
+    "url": "https://ndautorepairs.co.uk/remapping/peugeot-207-2006-1-6-hdi-16v-90hp/"
+   }
+  ]
+ },
+ {
+  "slug": "ford-2-0-tdci-150",
+  "nombre": "2.0 TDCi 150 CV",
+  "marca": "Ford",
+  "tipo": "Diésel",
+  "codigos": "Duratorq 2.0 TDCi",
+  "anios": "2014-2019",
+  "coches": "Focus III (restyling), Kuga II",
+  "cv": 150,
+  "nm": 370,
+  "cv1": [
+   195,
+   200
+  ],
+  "nm1": [
+   440,
+   450
+  ],
+  "distribucion": null,
+  "nota": "Con cambio PowerShift, confirma que el taller ajusta también la caja. El filtro de partículas debe seguir activo.",
+  "fuentes": [
+   {
+    "titulo": "CSC Motors – Kuga 2013-2016 2.0 TDCi 150",
+    "url": "https://www.cscmotors.com/remapping-stats/Ford/kuga/2013-2016/kuga-2-0-tdci-150hp-2516"
+   },
+   {
+    "titulo": "ND Auto Repairs – Kuga 2013-2016 2.0 TDCi 150",
+    "url": "https://ndautorepairs.co.uk/remapping/ford-kuga-2013-2016-2-0-tdci-150hp/"
+   }
+  ]
+ },
+ {
+  "slug": "renault-1-5-blue-dci-95",
+  "nombre": "1.5 Blue dCi 95 CV",
+  "marca": "Renault / Dacia",
+  "tipo": "Diésel",
+  "codigos": "K9K",
+  "anios": "2018-2020",
+  "coches": "Renault Captur II, Mégane IV; Dacia Duster II",
+  "cv": 95,
+  "nm": 240,
+  "cv1": [
+   131,
+   140
+  ],
+  "nm1": [
+   300,
+   306
+  ],
+  "distribucion": null,
+  "nota": "Es el mismo K9K que el de 115 CV, limitado por software. Lleva AdBlue: la repro tiene que mantenerlo.",
+  "fuentes": [
+   {
+    "titulo": "Chiptuning Reseller – Captur 2019-2023 1.5 Blue dCi 95",
+    "url": "https://chiptuningreseller.com/chip-tuning/cars/renault/captur-qm3/3314-2019-2023/9473-15-bluedci/9473"
+   },
+   {
+    "titulo": "Elaborazioni Taglienti – Captur 2019-2023 1.5 Blue dCi 95",
+    "url": "https://elaborazioni-taglienti.file-service.com/it/le-nostre-mappature/renault/captur/2019-2023/15-bluedci-95hp"
+   }
+  ]
+ },
+ {
+  "slug": "psa-1-5-bluehdi-100",
+  "nombre": "1.5 BlueHDi 100 CV",
+  "marca": "Peugeot / Citroën",
+  "tipo": "Diésel",
+  "codigos": "DV5R",
+  "anios": "2018-2023",
+  "coches": "Peugeot 208 II, 2008 II; Citroën C3 III (102 CV)",
+  "cv": 100,
+  "nm": 250,
+  "cv1": [
+   137,
+   140
+  ],
+  "nm1": [
+   300,
+   337
+  ],
+  "distribucion": null,
+  "nota": "Lleva AdBlue y filtro de partículas: la repro debe mantener los dos. Usa el aceite que marca el fabricante y no alargues los cambios.",
+  "fuentes": [
+   {
+    "titulo": "Chiptuning Reseller – Peugeot 208 (2019-) 1.5 BlueHDi 100",
+    "url": "https://chiptuningreseller.com/chip-tuning/cars/peugeot/208/102019/15-bluehdi/20250"
+   },
+   {
+    "titulo": "CSC Motors – Peugeot 2008 1.5 BlueHDi 100 (2019-)",
+    "url": "https://cscmotors.com/remapping-stats/Peugeot/2008/2019/2008-1-5-bluehdi-100hp-4161"
+   }
+  ]
+ },
+ {
+  "slug": "renault-1-3-tce-160",
+  "nombre": "1.3 TCe 160 CV",
+  "marca": "Renault / Nissan",
+  "tipo": "Gasolina",
+  "codigos": "H5H / HR13DDT",
+  "anios": "2018-2023",
+  "coches": "Renault Mégane IV, Kadjar (restyling); Nissan Qashqai J11 1.3 DIG-T",
+  "cv": 160,
+  "nm": 260,
+  "cv1": [
+   165,
+   165
+  ],
+  "nm1": [
+   300,
+   300
+  ],
+  "distribucion": null,
+  "nota": "Gana poca potencia pero bastante par. Con cambio EDC, confirma que el taller ajusta también la caja.",
+  "fuentes": [
+   {
+    "titulo": "CSC Motors – Mégane 4 (2021-) 1.3 TCe 160",
+    "url": "https://www.cscmotors.com/remapping-stats/Renault/megane/4-2021/megane-1-3-tce-160hp-4795"
+   },
+   {
+    "titulo": "TuneHub Files – Scénic IV 1.3 TCe 160",
+    "url": "https://tunehubfiles.file-service.com/account/en/specs-pages/renault/scenic/iv-2018-g/13-tce-160hp"
+   }
+  ]
+ },
+ {
+  "slug": "opel-1-6-cdti-110",
+  "nombre": "1.6 CDTI 110 CV",
+  "marca": "Opel",
+  "tipo": "Diésel",
+  "codigos": "B16DTL, B16DTE, B16DTU",
+  "anios": "2014-2018",
+  "coches": "Astra J, Astra K, Meriva B, Mokka X",
+  "cv": 110,
+  "nm": 300,
+  "cv1": [
+   140,
+   140
+  ],
+  "nm1": [
+   350,
+   360
+  ],
+  "distribucion": null,
+  "nota": "Es el mismo motor que el de 136 CV, con menos potencia por software. El filtro de partículas debe seguir activo.",
+  "fuentes": [
+   {
+    "titulo": "Chiptuning Reseller – Astra K 1.6 CDTI 110",
+    "url": "https://chiptuningreseller.com/chip-tuning/cars/opel/astra/k-092015-2019/16-cdti/20184"
+   },
+   {
+    "titulo": "ByteFLASH – Astra J 1.6 CDTI 110",
+    "url": "https://byteflash.co.uk/tuning-files/opel/astra/j-2009-2015/1-6-cdti-110hp/"
+   }
+  ]
+ },
+ {
+  "slug": "opel-1-3-cdti-95",
+  "nombre": "1.3 CDTI 95 CV",
+  "marca": "Opel",
+  "tipo": "Diésel",
+  "codigos": "A13DTE, B13DTE",
+  "anios": "2011-2018",
+  "coches": "Corsa D, Corsa E, Meriva B",
+  "cv": 95,
+  "nm": 190,
+  "cv1": [
+   111,
+   115
+  ],
+  "nm1": [
+   226,
+   240
+  ],
+  "distribucion": null,
+  "nota": "Es el 1.3 Multijet de Fiat. La ganancia es pequeña; antes de reprogramar revisa la cadena de distribución y el filtro de partículas.",
+  "fuentes": [
+   {
+    "titulo": "Chiptuning Reseller – Corsa E 1.3 CDTI 95",
+    "url": "https://chiptuningreseller.com/chip-tuning/cars/opel/corsa/e-2014-2019/13-cdti/9402"
+   },
+   {
+    "titulo": "ND Auto Repairs – Corsa D 1.3 CDTi 95",
+    "url": "https://ndautorepairs.co.uk/remapping/opel-corsa-d-2006-2015-1-3-cdti-95hp/"
+   }
+  ]
+ },
+ {
+  "slug": "kia-1-6-crdi-115",
+  "nombre": "1.6 CRDi 115 CV",
+  "marca": "Hyundai / Kia",
+  "tipo": "Diésel",
+  "codigos": "U2",
+  "anios": "2018-2020",
+  "coches": "Kia Ceed III, Sportage IV (restyling); Hyundai Tucson III (restyling), i30 III",
+  "cv": 115,
+  "nm": 280,
+  "cv1": [
+   145,
+   145
+  ],
+  "nm1": [
+   320,
+   320
+  ],
+  "distribucion": null,
+  "nota": "Algunas unidades llevan centralita Kefico que no todos los talleres pueden leer: pregunta antes. El filtro de partículas debe seguir activo.",
+  "fuentes": [
+   {
+    "titulo": "CSC Motors – Kia Ceed 2018 1.6 CRDi 115",
+    "url": "https://www.cscmotors.com/remapping-stats/Kia/ceed/2018/ceed-1-6-crdi-115hp-3045"
+   },
+   {
+    "titulo": "ByteFLASH – Kia Ceed 2018 1.6 CRDi 115",
+    "url": "https://byteflash.co.uk/tuning-files/kia/ceed/2018/1-6-crdi-115hp/"
+   }
+  ]
+ },
+ {
+  "slug": "toyota-1-4-d-4d-90",
+  "nombre": "1.4 D-4D 90 CV",
+  "marca": "Toyota",
+  "tipo": "Diésel",
+  "codigos": "1ND-TV",
+  "anios": "2004-2012",
+  "coches": "Yaris II, Auris I, Corolla (E12)",
+  "cv": 90,
+  "nm": 190,
+  "cv1": [
+   111,
+   115
+  ],
+  "nm1": [
+   246,
+   250
+  ],
+  "distribucion": null,
+  "nota": "El par de serie sube a 205 Nm en los Auris desde 2009. Con muchos kilómetros, revisa inyectores y consumo de aceite antes de reprogramar.",
+  "fuentes": [
+   {
+    "titulo": "Chiptuning Reseller – Auris 2006-2012 1.4 D-4D 90",
+    "url": "https://chiptuningreseller.com/chip-tuning/cars/toyota/auris/2006-2012/14-d4d/4908"
+   },
+   {
+    "titulo": "ByteFLASH – Auris 2006-2012 1.4 D-4D 90",
+    "url": "https://byteflash.co.uk/tuning-files/toyota/auris/2006-2012/1-4-d4-d-90hp/"
+   }
+  ]
+ },
+ {
+  "slug": "bmw-120d-177-n47",
+  "nombre": "120d 177 CV (N47)",
+  "marca": "BMW",
+  "tipo": "Diésel",
+  "codigos": "N47D20C",
+  "anios": "2007-2012",
+  "coches": "Serie 1 E87 (restyling), Serie 3 E90 (320d), X1 E84 (20d)",
+  "cv": 177,
+  "nm": 350,
+  "cv1": [
+   208,
+   210
+  ],
+  "nm1": [
+   418,
+   420
+  ],
+  "distribucion": null,
+  "nota": "Los N47 de 2007 a 2009 son los que más fallan de cadena de distribución. Si suena en la parte trasera del motor, arréglalo antes de reprogramar.",
+  "fuentes": [
+   {
+    "titulo": "Chiptuning Reseller – Serie 1 E8x LCI 120d",
+    "url": "https://chiptuningreseller.com/chip-tuning/cars/bmw/1-serie/e8x-lci-2007-2011/120d/693"
+   },
+   {
+    "titulo": "CSC Motors – Serie 1 E8x LCI 120d 177",
+    "url": "https://www.cscmotors.com/remapping-stats/BMW/1-series/e8x-lci-2007-2011/120d-177hp-930"
+   }
+  ]
+ },
+ {
+  "slug": "bmw-520d-184-n47",
+  "nombre": "520d 184 CV (N47)",
+  "marca": "BMW",
+  "tipo": "Diésel",
+  "codigos": "N47D20C",
+  "anios": "2010-2014",
+  "coches": "Serie 5 F10 / F11, X3 F25 (xDrive20d)",
+  "cv": 184,
+  "nm": 380,
+  "cv1": [
+   210,
+   215
+  ],
+  "nm1": [
+   435,
+   440
+  ],
+  "distribucion": null,
+  "nota": "Ten en cuenta la cadena de distribución del N47 antes de nada. Con cambio automático, confirma que el taller ajusta también la caja.",
+  "fuentes": [
+   {
+    "titulo": "Chiptuning Reseller – Serie 5 F1x 520d",
+    "url": "https://chiptuningreseller.com/chip-tuning/cars/bmw/5-serie/148-f1x-2010-102016/974-520d/974"
+   },
+   {
+    "titulo": "CSC Motors – Serie 5 F1x 520d 184",
+    "url": "https://www.cscmotors.com/remapping-stats/BMW/5-series/f1x-2010-10-2016/520d-184hp-1232"
+   }
+  ]
+ },
+ {
+  "slug": "bmw-320d-190-b47",
+  "nombre": "320d 190 CV (B47)",
+  "marca": "BMW",
+  "tipo": "Diésel",
+  "codigos": "B47D20",
+  "anios": "2015-2020",
+  "coches": "Serie 3 F30 / F31 (restyling), Serie 4 F32 (420d)",
+  "cv": 190,
+  "nm": 400,
+  "cv1": [
+   218,
+   220
+  ],
+  "nm1": [
+   438,
+   440
+  ],
+  "distribucion": null,
+  "nota": "La ganancia de par es pequeña porque el motor ya sale bastante apurado. Con cambio automático, confirma que el taller ajusta también la caja.",
+  "fuentes": [
+   {
+    "titulo": "Chiptuning Reseller – Serie 3 F3x LCI 320d",
+    "url": "https://chiptuningreseller.com/chip-tuning/cars/bmw/3-serie/f3x-lci-062015-2019/320d/9142"
+   },
+   {
+    "titulo": "CSC Motors – Serie 3 F3x LCI 320d 190",
+    "url": "https://www.cscmotors.com/remapping-stats/BMW/3-series/f3x-lci-06-2015-2019/320d-190hp-1113"
+   }
+  ]
+ },
+ {
+  "slug": "mercedes-220d-194-om654",
+  "nombre": "E 220 d 194 CV (OM654)",
+  "marca": "Mercedes-Benz",
+  "tipo": "Diésel",
+  "codigos": "OM654",
+  "anios": "2016-2022",
+  "coches": "Clase E W213, Clase C W205 (desde 2018), GLC X253 (desde 2019)",
+  "cv": 194,
+  "nm": 400,
+  "cv1": [
+   217,
+   220
+  ],
+  "nm1": [
+   477,
+   480
+  ],
+  "distribucion": null,
+  "nota": "Lleva AdBlue, filtro de partículas y dos EGR: la repro debe mantenerlos. Con el cambio 9G-Tronic, confirma que el taller ajusta también la caja.",
+  "fuentes": [
+   {
+    "titulo": "Chiptuning Reseller – Clase E W213 220d",
+    "url": "https://chiptuningreseller.com/chip-tuning/cars/mercedes-benz/e-e-coupe/w213-2016-2020/220d/18777"
+   },
+   {
+    "titulo": "CSC Motors – E 220 d 194 (W213)",
+    "url": "https://www.cscmotors.com/remapping-stats/Mercedes-Benz/e-class/w213-2016/e220-d-194hp-3687"
    }
   ]
  }
