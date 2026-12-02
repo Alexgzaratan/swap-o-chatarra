@@ -45,6 +45,11 @@
           { "nombre": "1.6 HDi / e-HDi 90-115 CV", "motor": "psa-1-6-hdi-dv6" },
           { "nombre": "1.2 PureTech 110 / 130 CV (desde 2014)", "motor": "stellantis-1-2-puretech" }
         ]}
+      ]},
+      { "modelo": "C4 Picasso", "generaciones": [
+        { "nombre": "C4 Picasso II", "anios": "2013-2018", "motores": [
+          { "nombre": "2.0 BlueHDi 150 CV", "motor": "psa-2-0-bluehdi-dw10f" }
+        ]}
       ]}
     ]
   },
@@ -200,12 +205,14 @@
         ]},
         { "nombre": "308 II", "anios": "2013-2021", "motores": [
           { "nombre": "1.6 BlueHDi 100 / 120 CV", "motor": "psa-1-6-hdi-dv6" },
-          { "nombre": "1.2 PureTech 110 / 130 CV", "motor": "stellantis-1-2-puretech" }
+          { "nombre": "1.2 PureTech 110 / 130 CV", "motor": "stellantis-1-2-puretech" },
+          { "nombre": "2.0 BlueHDi 150 / 180 CV", "motor": "psa-2-0-bluehdi-dw10f" }
         ]}
       ]},
       { "modelo": "3008", "generaciones": [
         { "nombre": "3008 II", "anios": "2016-2022", "motores": [
-          { "nombre": "1.2 PureTech 130 CV", "motor": "stellantis-1-2-puretech" }
+          { "nombre": "1.2 PureTech 130 CV", "motor": "stellantis-1-2-puretech" },
+          { "nombre": "2.0 BlueHDi 150 / 180 CV", "motor": "psa-2-0-bluehdi-dw10f" }
         ]}
       ]},
       { "modelo": "407", "generaciones": [
@@ -237,9 +244,15 @@
           { "nombre": "1.5 dCi 75 / 90 / 110 CV", "motor": "renault-1-5-dci-k9k" }
         ]}
       ]},
+      { "modelo": "Laguna", "generaciones": [
+        { "nombre": "Laguna II", "anios": "2001-2007", "motores": [
+          { "nombre": "1.9 dCi", "motor": "renault-1-9-dci-f9q" }
+        ]}
+      ]},
       { "modelo": "Mégane", "generaciones": [
         { "nombre": "Mégane II", "anios": "2002-2009", "motores": [
-          { "nombre": "1.6 16V 110 / 115 CV", "motor": "renault-1-6-16v-k4m" }
+          { "nombre": "1.6 16V 110 / 115 CV", "motor": "renault-1-6-16v-k4m" },
+          { "nombre": "1.9 dCi", "motor": "renault-1-9-dci-f9q" }
         ]},
         { "nombre": "Mégane III", "anios": "2008-2016", "motores": [
           { "nombre": "1.5 dCi 85 / 90 / 105 / 110 CV", "motor": "renault-1-5-dci-k9k" },
@@ -247,6 +260,9 @@
         ]}
       ]},
       { "modelo": "Scénic", "generaciones": [
+        { "nombre": "Scénic II", "anios": "2003-2009", "motores": [
+          { "nombre": "1.9 dCi", "motor": "renault-1-9-dci-f9q" }
+        ]},
         { "nombre": "Scénic III", "anios": "2009-2016", "motores": [
           { "nombre": "1.5 dCi 85 / 105 / 110 CV", "motor": "renault-1-5-dci-k9k" }
         ]}

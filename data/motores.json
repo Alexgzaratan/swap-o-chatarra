@@ -347,5 +347,55 @@
         "url": "https://www.completecar.ie/askusanything/question/13067/When-to-change-an-Opel-Astras-timing-belt"
       }
     ]
+  },
+  {
+    "slug": "psa-2-0-bluehdi-dw10f",
+    "nombre": "2.0 BlueHDi",
+    "marca": "Peugeot / Citroën",
+    "codigos": "DW10F",
+    "anios": "2013-2022",
+    "coches": "Peugeot 308 II, 3008 II; Citroën C4 Picasso II",
+    "tipo": "Correa seca",
+    "km": 150000,
+    "anos": 10,
+    "km_severo": 140000,
+    "nota": "Los primeros Euro 6 tienen 180.000 km o 10 años; desde septiembre de 2018 son 150.000 km o 10 años. Usamos el más corto, y 140.000 km en uso severo.",
+    "fuentes": [
+      {
+        "titulo": "Haynes – Plan de mantenimiento Peugeot 308 2013-2021",
+        "url": "https://uk.haynes.com/de/pages/maintenance-plans-car-peugeot-308-2013-2021"
+      },
+      {
+        "titulo": "Plan de mantenimiento Peugeot 5008 2.0 BlueHDi 150",
+        "url": "https://www.forum-peugeot.com/wp-content/uploads/2017/03/planentretien5008bluehdi150bvm6.pdf"
+      },
+      {
+        "titulo": "Haynes – Plan de mantenimiento Citroën C4 Picasso 2013-2018",
+        "url": "https://uk.haynes.com/pages/maintenance-plans-car-citroen-c4-picasso-2013-2018"
+      }
+    ]
+  },
+  {
+    "slug": "renault-1-9-dci-f9q",
+    "nombre": "1.9 dCi (F9Q)",
+    "marca": "Renault",
+    "codigos": "F9Q",
+    "anios": "2001-2009",
+    "coches": "Mégane II, Scénic II, Laguna II",
+    "tipo": "Correa seca",
+    "km": 120000,
+    "anos": 5,
+    "km_severo": null,
+    "nota": "Renault pide 120.000 km o 5 años en casi todas las versiones; desde febrero de 2008 sube a 160.000 km o 6 años. Si no sabes la fecha del motor, usa el intervalo corto.",
+    "fuentes": [
+      {
+        "titulo": "Haynes – Plan de mantenimiento Renault Mégane II",
+        "url": "https://uk.haynes.com/pages/maintenance-plans-car-renault-megane-ii-2002-2010"
+      },
+      {
+        "titulo": "L'argus – Tabla de intervalos de correa (1.9 dCi)",
+        "url": "https://www.largus.fr/forum-auto/tutoriels-et-topics-de-reference/tuto-preconisations-changement-courroies-de-distribution/243826.html"
+      }
+    ]
   }
 ]

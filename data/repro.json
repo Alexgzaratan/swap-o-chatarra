@@ -761,7 +761,7 @@
    450,
    460
   ],
-  "distribucion": null,
+  "distribucion": "psa-2-0-bluehdi-dw10f",
   "nota": "Gana mucho par: con cambio manual, revisa embrague y volante bimasa. El AdBlue y el filtro de partículas tienen que seguir activos.",
   "fuentes": [
    {
@@ -1984,6 +1984,564 @@
    {
     "titulo": "CSC Motors – E 220 d 194 (W213)",
     "url": "https://www.cscmotors.com/remapping-stats/Mercedes-Benz/e-class/w213-2016/e220-d-194hp-3687"
+   }
+  ]
+ },
+ {
+  "slug": "vw-1-6-tdi-90",
+  "nombre": "1.6 TDI CR 90 CV",
+  "marca": "Volkswagen / Seat / Skoda / Audi",
+  "tipo": "Diésel",
+  "codigos": "CAYB (EA189)",
+  "anios": "2009-2015",
+  "coches": "Golf VI, Polo 6R, Ibiza 6J, León II, Fabia II",
+  "cv": 90,
+  "nm": 230,
+  "cv1": [
+   140,
+   140
+  ],
+  "nm1": [
+   310,
+   320
+  ],
+  "distribucion": "vw-1-6-tdi-cr",
+  "nota": "Es el mismo bloque que el 1.6 TDI de 105 CV con menos potencia por software: por eso gana tanto. Lleva filtro de partículas y debe seguir activo.",
+  "fuentes": [
+   {
+    "titulo": "CSC Motors – Golf 6 1.6 TDI 90",
+    "url": "https://www.cscmotors.com/remapping-stats/Volkswagen/golf/golf-6-2009-2012/golf-1-6-tdi-90hp-5727"
+   },
+   {
+    "titulo": "Tunehub Files – Golf 6 1.6 TDI 90",
+    "url": "https://tunehubfiles.file-service.com/account/en/specs-pages/volkswagen/golf/golf-6-2009-2012/16-tdi-90hp"
+   }
+  ]
+ },
+ {
+  "slug": "vw-1-6-tdi-115",
+  "nombre": "1.6 TDI 115 CV (EA288)",
+  "marca": "Volkswagen / Seat / Skoda / Audi",
+  "tipo": "Diésel",
+  "codigos": "EA288",
+  "anios": "2016-2021",
+  "coches": "Golf VII (restyling), León III (restyling), Octavia III (restyling), Ibiza V, Arona",
+  "cv": 115,
+  "nm": 250,
+  "cv1": [
+   140,
+   149
+  ],
+  "nm1": [
+   300,
+   314
+  ],
+  "distribucion": null,
+  "nota": "Lleva filtro de partículas: la repro debe mantenerlo activo. Skoda lo anuncia como 116 CV en el Octavia; es el mismo motor.",
+  "fuentes": [
+   {
+    "titulo": "CSC Motors – Golf 7 (2017-2020) 1.6 TDI 115",
+    "url": "https://www.cscmotors.com/remapping-stats/Volkswagen/golf/golf-7-2017/golf-1-6-tdi-115hp-5765"
+   },
+   {
+    "titulo": "Chiptuning Reseller – Golf VII restyling 1.6 TDI",
+    "url": "https://chiptuningreseller.com/chip-tuning/cars/volkswagen/golf/golf-vii-mk2-022017-2020/16-tdi/19909"
+   }
+  ]
+ },
+ {
+  "slug": "vw-1-4-tsi-122",
+  "nombre": "1.4 TSI 122 CV",
+  "marca": "Volkswagen / Seat / Skoda / Audi",
+  "tipo": "Gasolina",
+  "codigos": "CAXA (EA111)",
+  "anios": "2008-2013",
+  "coches": "Golf VI, Octavia II",
+  "cv": 122,
+  "nm": 200,
+  "cv1": [
+   140,
+   145
+  ],
+  "nm1": [
+   245,
+   250
+  ],
+  "distribucion": null,
+  "nota": "Lleva cadena de distribución, con fama de estirarse. Si suena al arrancar en frío, revísala antes de reprogramar.",
+  "fuentes": [
+   {
+    "titulo": "CSC Motors – Golf 6 1.4 TSI 122",
+    "url": "https://www.cscmotors.com/remapping-stats/Volkswagen/golf/golf-6-2009-2012/golf-1-4-tsi-122hp-5723"
+   },
+   {
+    "titulo": "Chiptuning Reseller – Golf VI 1.4 TSI",
+    "url": "https://chiptuningreseller.com/chip-tuning/cars/volkswagen/golf/golf-vi-2008-2012/14-tsi/5084"
+   }
+  ]
+ },
+ {
+  "slug": "vw-1-4-tdi-90",
+  "nombre": "1.4 TDI 90 CV (3 cilindros)",
+  "marca": "Volkswagen / Seat / Skoda / Audi",
+  "tipo": "Diésel",
+  "codigos": "EA288",
+  "anios": "2014-2018",
+  "coches": "Polo 6R (restyling), Ibiza 6J (restyling), Fabia III",
+  "cv": 90,
+  "nm": 230,
+  "cv1": [
+   115,
+   115
+  ],
+  "nm1": [
+   280,
+   280
+  ],
+  "distribucion": null,
+  "nota": "Tricilíndrico con filtro de partículas, que debe seguir activo. Las dos fuentes dan la misma cifra.",
+  "fuentes": [
+   {
+    "titulo": "CSC Motors – Polo 6C 1.4 TDI 90",
+    "url": "https://www.cscmotors.com/remapping-stats/Volkswagen/polo/2014-2017-6c/polo-1-4-tdi-90hp-5980"
+   },
+   {
+    "titulo": "ND Auto Repairs – Polo 6C 1.4 TDI 90",
+    "url": "https://ndautorepairs.co.uk/remapping/volkswagen-polo-2014-2017-6c-1-4-tdi-90hp/"
+   }
+  ]
+ },
+ {
+  "slug": "vw-2-0-tdi-143",
+  "nombre": "2.0 TDI CR 143 CV",
+  "marca": "Volkswagen / Seat / Skoda / Audi",
+  "tipo": "Diésel",
+  "codigos": "CAGA (EA189)",
+  "anios": "2007-2013",
+  "coches": "Audi A4 B8, A5 Sportback",
+  "cv": 143,
+  "nm": 320,
+  "cv1": [
+   185,
+   186
+  ],
+  "nm1": [
+   410,
+   411
+  ],
+  "distribucion": "vw-2-0-tdi-common-rail",
+  "nota": "Common rail con filtro de partículas y sin AdBlue. Con cambio automático Multitronic, confirma que el taller tiene en cuenta el límite de par de la caja.",
+  "fuentes": [
+   {
+    "titulo": "CSC Motors – A4 B8 2.0 TDI CR 143",
+    "url": "https://www.cscmotors.com/remapping-stats/Audi/a4/b8-2008-2011/a4-2-0-tdi-cr-143hp-515"
+   },
+   {
+    "titulo": "Chiptuning Reseller – A4 B8 2.0 TDI",
+    "url": "https://chiptuningreseller.com/chip-tuning/cars/audi/a4/b8-mk1-2008-2011/20-tdi/295"
+   }
+  ]
+ },
+ {
+  "slug": "psa-1-6-hdi-112",
+  "nombre": "1.6 HDi 112 CV",
+  "marca": "Peugeot / Citroën",
+  "tipo": "Diésel",
+  "codigos": "DV6C",
+  "anios": "2010-2013",
+  "coches": "Peugeot 308 I (restyling), 3008 I",
+  "cv": 112,
+  "nm": 270,
+  "cv1": [
+   140,
+   140
+  ],
+  "nm1": [
+   330,
+   330
+  ],
+  "distribucion": "psa-1-6-hdi-dv6",
+  "nota": "DV6 de 8 válvulas con filtro de partículas. Revisa arandelas de inyectores y turbo antes de reprogramar.",
+  "fuentes": [
+   {
+    "titulo": "Chiptuning Reseller – 3008 1.6 HDi 112",
+    "url": "https://chiptuningreseller.com/chip-tuning/cars/peugeot/3008/042009-2013/16-hdi/3850"
+   },
+   {
+    "titulo": "Active Motion Performance – 308 1.6 e-HDi 112",
+    "url": "https://activemotion-performance.file-service.com/en/tuning-specs/peugeot/308/2007-2013/16-e-hdi-8v-112hp"
+   }
+  ]
+ },
+ {
+  "slug": "psa-1-6-hdi-92",
+  "nombre": "1.6 HDi 92 CV",
+  "marca": "Peugeot / Citroën",
+  "tipo": "Diésel",
+  "codigos": "DV6D",
+  "anios": "2009-2015",
+  "coches": "Peugeot 207 (restyling), 308 I (restyling); Citroën C3 II",
+  "cv": 92,
+  "nm": 230,
+  "cv1": [
+   111,
+   115
+  ],
+  "nm1": [
+   270,
+   276
+  ],
+  "distribucion": "psa-1-6-hdi-dv6",
+  "nota": "Es el DV6 de 8 válvulas, distinto del 1.6 HDi 90 de 16 válvulas anterior. Algunas versiones llevan filtro de partículas y debe seguir activo.",
+  "fuentes": [
+   {
+    "titulo": "Chiptuning Reseller – 308 I 1.6 HDi 92",
+    "url": "https://chiptuningreseller.com/chip-tuning/cars/peugeot/308/ph1-2007-2013/16-hdi/3817"
+   },
+   {
+    "titulo": "Active Motion Performance – Partner 1.6 HDi 92",
+    "url": "https://activemotion-performance.file-service.com/en/tuning-specs/peugeot/partner/2008-2012/16-hdi-8v-92hp"
+   }
+  ]
+ },
+ {
+  "slug": "renault-1-5-dci-106",
+  "nombre": "1.5 dCi 106 CV",
+  "marca": "Renault / Nissan",
+  "tipo": "Diésel",
+  "codigos": "K9K",
+  "anios": "2005-2010",
+  "coches": "Renault Mégane II, Nissan Qashqai J10",
+  "cv": 106,
+  "nm": 240,
+  "cv1": [
+   125,
+   132
+  ],
+  "nm1": [
+   290,
+   302
+  ],
+  "distribucion": "renault-1-5-dci-k9k",
+  "nota": "Renault lo anuncia como 105 CV y Nissan como 106: es el mismo motor. Vigila los cojinetes de biela si los cambios de aceite han sido espaciados.",
+  "fuentes": [
+   {
+    "titulo": "Chiptuning Reseller – Mégane II 1.5 dCi 105",
+    "url": "https://chiptuningreseller.com/chip-tuning/cars/renault/megane/megane-2-2002-2008/15-dci/4339"
+   },
+   {
+    "titulo": "ByteFLASH – Qashqai 1.5 dCi 106",
+    "url": "https://byteflash.co.uk/tuning-files/nissan/qashqai/2007-2013/1-5-dci-106hp/"
+   }
+  ]
+ },
+ {
+  "slug": "renault-1-3-tce-130",
+  "nombre": "1.3 TCe 130 CV",
+  "marca": "Renault / Dacia",
+  "tipo": "Gasolina",
+  "codigos": "H5H",
+  "anios": "2019-2024",
+  "coches": "Captur II, Clio V, Duster II",
+  "cv": 130,
+  "nm": 240,
+  "cv1": [
+   165,
+   166
+  ],
+  "nm1": [
+   300,
+   301
+  ],
+  "distribucion": null,
+  "nota": "Lleva cadena de distribución y filtro de partículas de gasolina. En el Captur II y el Clio V solo se vendió al principio; luego pasó a 140 CV.",
+  "fuentes": [
+   {
+    "titulo": "Chiptuning Reseller – Captur II 1.3 TCe 130",
+    "url": "https://chiptuningreseller.com/chip-tuning/cars/renault/captur-qm3/3314-2019-2023/9382-13-tce/9382"
+   },
+   {
+    "titulo": "Less and More – Captur 1.3 TCe 130",
+    "url": "https://lessandmore.file-service.com/tuning-specs/renault/captur/2019-2023/13-tce-130hp"
+   }
+  ]
+ },
+ {
+  "slug": "ford-1-6-tdci-95",
+  "nombre": "1.6 TDCi 95 CV",
+  "marca": "Ford",
+  "tipo": "Diésel",
+  "codigos": "DV6",
+  "anios": "2010-2015",
+  "coches": "Focus III, C-Max II",
+  "cv": 95,
+  "nm": 230,
+  "cv1": [
+   120,
+   122
+  ],
+  "nm1": [
+   272,
+   280
+  ],
+  "distribucion": "psa-1-6-hdi-dv6",
+  "nota": "Es el mismo bloque DV6 de PSA. Revisa el filtro de partículas y las arandelas de inyectores antes de reprogramar.",
+  "fuentes": [
+   {
+    "titulo": "Chiptuning Reseller – Focus III 1.6 TDCi 95",
+    "url": "https://chiptuningreseller.com/chip-tuning/cars/ford/focus/365-iii-2010-2014/1928-16-tdci/1928"
+   },
+   {
+    "titulo": "ByteFLASH – Focus 1.6 TDCi 95",
+    "url": "https://byteflash.co.uk/tuning-files/ford/focus/2011-2014/1-6-tdci-95hp/"
+   }
+  ]
+ },
+ {
+  "slug": "ford-2-0-ecoblue-150",
+  "nombre": "2.0 EcoBlue 150 CV",
+  "marca": "Ford",
+  "tipo": "Diésel",
+  "codigos": "EcoBlue 2.0",
+  "anios": "2018-2021",
+  "coches": "Focus IV, Kuga III (mild hybrid)",
+  "cv": 150,
+  "nm": 370,
+  "cv1": [
+   190,
+   195
+  ],
+  "nm1": [
+   410,
+   440
+  ],
+  "distribucion": null,
+  "nota": "Lleva filtro de partículas, que debe seguir activo. En el Kuga III es la versión mild hybrid y el mapa puede cambiar.",
+  "fuentes": [
+   {
+    "titulo": "Chiptuning Reseller – Focus IV 2.0 EcoBlue 150",
+    "url": "https://chiptuningreseller.com/chip-tuning/cars/ford/focus/367-iv-2019-2021/1958-20-ecoblue/1958"
+   },
+   {
+    "titulo": "ByteFLASH – Focus 2018 2.0 EcoBlue 150",
+    "url": "https://byteflash.co.uk/tuning-files/ford/focus/2018/2-0-ecoblue-150hp/"
+   }
+  ]
+ },
+ {
+  "slug": "opel-1-7-cdti-125",
+  "nombre": "1.7 CDTI 125 CV",
+  "marca": "Opel",
+  "tipo": "Diésel",
+  "codigos": "A17DTR",
+  "anios": "2009-2012",
+  "coches": "Astra J",
+  "cv": 125,
+  "nm": 280,
+  "cv1": [
+   146,
+   150
+  ],
+  "nm1": [
+   326,
+   330
+  ],
+  "distribucion": "opel-1-7-cdti",
+  "nota": "Desde 2012 lo sustituyó la versión de 130 CV. Comprueba embrague y volante antes: es su punto débil.",
+  "fuentes": [
+   {
+    "titulo": "Chiptuning Reseller – Astra J 1.7 CDTI",
+    "url": "https://chiptuningreseller.com/chip-tuning/cars/opel/astra/768-j-092009-2015/3556-17-cdti/3556"
+   },
+   {
+    "titulo": "ByteFLASH – Astra J 1.7 CDTi 125",
+    "url": "https://byteflash.co.uk/tuning-files/opel/astra/j-2009-2015/1-7-cdti-125hp/"
+   }
+  ]
+ },
+ {
+  "slug": "hyundai-1-6-crdi-128",
+  "nombre": "1.6 CRDi 128 CV",
+  "marca": "Hyundai / Kia",
+  "tipo": "Diésel",
+  "codigos": "D4FB",
+  "anios": "2012-2015",
+  "coches": "Hyundai i30 II, Kia Ceed II",
+  "cv": 128,
+  "nm": 260,
+  "cv1": [
+   154,
+   160
+  ],
+  "nm1": [
+   320,
+   325
+  ],
+  "distribucion": null,
+  "nota": "Datos con cambio manual; con cambio automático la ganancia cambia. El filtro de partículas debe seguir activo.",
+  "fuentes": [
+   {
+    "titulo": "CSC Motors – Kia Ceed 1.6 CRDi 128",
+    "url": "https://www.cscmotors.com/remapping-stats/Kia/ceed/2010-2015/ceed-1-6-crdi-128hp-3032"
+   },
+   {
+    "titulo": "ByteFLASH – Hyundai i30 1.6 CRDi 128",
+    "url": "https://byteflash.co.uk/tuning-files/hyundai/i30/2010-2015/1-6-crdi-128hp/"
+   }
+  ]
+ },
+ {
+  "slug": "mercedes-200-cdi-136-om651",
+  "nombre": "200 CDI 136 CV (OM651)",
+  "marca": "Mercedes-Benz",
+  "tipo": "Diésel",
+  "codigos": "OM651",
+  "anios": "2009-2014",
+  "coches": "Clase C W204, Clase E W212",
+  "cv": 136,
+  "nm": 360,
+  "cv1": [
+   185,
+   205
+  ],
+  "nm1": [
+   450,
+   465
+  ],
+  "distribucion": null,
+  "nota": "El C 200 CDI de antes de 2009 es otro motor (OM646) y no sirve esta tabla. Con cambio automático, confirma que el taller ajusta también la caja.",
+  "fuentes": [
+   {
+    "titulo": "Chiptuning Reseller – Clase C W204 200 CDI",
+    "url": "https://chiptuningreseller.com/chip-tuning/cars/mercedes-benz/c/622-w204-2010-2015/2843-200-cdi/2843"
+   },
+   {
+    "titulo": "CSC Motors – C 200 CDI 136 (W204)",
+    "url": "https://www.cscmotors.com/remapping-stats/Mercedes-Benz/c-class/w204-2010-2014/c200-cdi-136hp-3453"
+   }
+  ]
+ },
+ {
+  "slug": "bmw-520d-190-b47",
+  "nombre": "520d 190 CV (B47)",
+  "marca": "BMW",
+  "tipo": "Diésel",
+  "codigos": "B47D20",
+  "anios": "2014-2017",
+  "coches": "Serie 5 F10 / F11 (restyling)",
+  "cv": 190,
+  "nm": 400,
+  "cv1": [
+   220,
+   223
+  ],
+  "nm1": [
+   440,
+   443
+  ],
+  "distribucion": null,
+  "nota": "Casi todos llevan cambio automático de 8 marchas: confirma que el taller ajusta también la caja. El filtro de partículas debe seguir activo.",
+  "fuentes": [
+   {
+    "titulo": "Chiptuning Reseller – Serie 5 F1x 520d",
+    "url": "https://chiptuningreseller.com/chip-tuning/cars/bmw/5-serie/148-f1x-2010-102016/975-520d/975"
+   },
+   {
+    "titulo": "ByteFLASH – Serie 5 F10/F11 520d 190",
+    "url": "https://byteflash.co.uk/tuning-files/bmw/5-series/f10-11-2010-2016/520d-190hp/"
+   }
+  ]
+ },
+ {
+  "slug": "bmw-118d-150-b47",
+  "nombre": "118d 150 CV (B47)",
+  "marca": "BMW",
+  "tipo": "Diésel",
+  "codigos": "B47D20",
+  "anios": "2015-2020",
+  "coches": "Serie 1 F20 (restyling), Serie 2 F22 (218d)",
+  "cv": 150,
+  "nm": 320,
+  "cv1": [
+   190,
+   190
+  ],
+  "nm1": [
+   400,
+   400
+  ],
+  "distribucion": null,
+  "nota": "Es el mismo B47 de 2 litros que el 120d, limitado por software. Las dos fuentes dan la misma cifra.",
+  "fuentes": [
+   {
+    "titulo": "ByteFLASH – Serie 1 F20 118d 150",
+    "url": "https://byteflash.co.uk/tuning-files/bmw/1-series/f20-2015-2018/118d-150hp/"
+   },
+   {
+    "titulo": "ND Auto Repairs – Serie 1 F20 118d 150",
+    "url": "https://ndautorepairs.co.uk/remapping/bmw-1-serie-f20-2015-2018-118d-150hp/"
+   }
+  ]
+ },
+ {
+  "slug": "toyota-1-6-d-4d-112",
+  "nombre": "1.6 D-4D 112 CV",
+  "marca": "Toyota",
+  "tipo": "Diésel",
+  "codigos": "1WW",
+  "anios": "2014-2018",
+  "coches": "Auris II (restyling), Verso (restyling), Avensis III (restyling)",
+  "cv": 112,
+  "nm": 270,
+  "cv1": [
+   140,
+   150
+  ],
+  "nm1": [
+   316,
+   320
+  ],
+  "distribucion": null,
+  "nota": "Es un motor de origen BMW con cadena de distribución. El filtro de partículas debe seguir activo.",
+  "fuentes": [
+   {
+    "titulo": "ND Auto Repairs – Auris 1.6 D-4D 112",
+    "url": "https://ndautorepairs.co.uk/remapping/toyota-auris-2015-2018-1-6-d4d-112hp/"
+   },
+   {
+    "titulo": "Chiptuning Reseller – Avensis 2015 1.6 D-4D",
+    "url": "https://chiptuningreseller.com/chip-tuning/cars/toyota/avensis/t270-2015/16-d-4d/4924"
+   }
+  ]
+ },
+ {
+  "slug": "renault-1-0-tce-90",
+  "nombre": "1.0 TCe 90 CV",
+  "marca": "Renault / Dacia",
+  "tipo": "Gasolina",
+  "codigos": "H4D",
+  "anios": "2020-2024",
+  "coches": "Dacia Sandero III, Renault Clio V",
+  "cv": 90,
+  "nm": 160,
+  "cv1": [
+   110,
+   110
+  ],
+  "nm1": [
+   210,
+   210
+  ],
+  "distribucion": null,
+  "nota": "Tricilíndrico turbo de gasolina. Con cambio CVT los datos pueden cambiar: pregunta al taller.",
+  "fuentes": [
+   {
+    "titulo": "Less and More – Sandero 2021 TCe 90",
+    "url": "https://lessandmore.file-service.com/tuning-specs/dacia/sandero/2021-g/tce-90-90hp"
+   },
+   {
+    "titulo": "Dyno Chiptuningfiles – Dacia Sandero TCe 90",
+    "url": "https://dyno-chiptuningfiles.com/chiptuning-file/dacia-sandero-tce-90-90hp"
    }
   ]
  }
