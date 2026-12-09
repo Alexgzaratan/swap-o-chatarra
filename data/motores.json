@@ -397,5 +397,78 @@
         "url": "https://www.largus.fr/forum-auto/tutoriels-et-topics-de-reference/tuto-preconisations-changement-courroies-de-distribution/243826.html"
       }
     ]
+  },
+  {
+    "slug": "ford-1-8-tdci",
+    "nombre": "1.8 TDCi",
+    "marca": "Ford",
+    "codigos": "KKDA, KKDB, FFBA (familia Duratorq Lynx)",
+    "anios": "2005-2011",
+    "coches": "Focus II, C-Max I, Mondeo IV",
+    "tipo": "Correa seca",
+    "km": 200000,
+    "anos": 10,
+    "km_severo": null,
+    "nota": "Ford pide cambiarla a los 200.000 km o 10 años, lo que llegue antes. En la Transit Connect el plan da 250.000 km, pero en turismos usa los 200.000.",
+    "fuentes": [
+      {
+        "titulo": "Haynes – Plan de mantenimiento Ford C-Max 2003-2011",
+        "url": "https://uk.haynes.com/pages/maintenance-plans-car-ford-c-max-2003-2011"
+      },
+      {
+        "titulo": "Haynes – Plan de mantenimiento Ford Mondeo IV 2007-2015",
+        "url": "https://uk.haynes.com/de/pages/maintenance-plans-car-ford-mondeo-mk-iv-2007-2015"
+      }
+    ]
+  },
+  {
+    "slug": "ford-1-6-ti-vct",
+    "nombre": "1.6 Ti-VCT",
+    "marca": "Ford",
+    "codigos": "HXDA, HXDB, SIDA, PNDA, PNBA (familia Sigma / Duratec)",
+    "anios": "2004-2018",
+    "coches": "Focus II, C-Max I, Focus III, Mondeo IV",
+    "tipo": "Correa seca",
+    "km": 160000,
+    "anos": 8,
+    "km_severo": null,
+    "nota": "Ford marca 160.000 km u 8 años. Si hay fuga de refrigerante o de aceite sobre la correa, cámbiala antes.",
+    "fuentes": [
+      {
+        "titulo": "Haynes – Plan de mantenimiento Ford C-Max 2003-2011",
+        "url": "https://uk.haynes.com/pages/maintenance-plans-car-ford-c-max-2003-2011"
+      },
+      {
+        "titulo": "Haynes – Plan de mantenimiento Ford Mondeo IV 2007-2015",
+        "url": "https://uk.haynes.com/de/pages/maintenance-plans-car-ford-mondeo-mk-iv-2007-2015"
+      },
+      {
+        "titulo": "BYmyCAR – Cuándo cambiar la correa de distribución de un Ford Focus",
+        "url": "https://www.bymycar.fr/webzine/au-bout-de-combien-de-km-faut-il-changer-la-courroie-de-distribution-dun-ford-focus/"
+      }
+    ]
+  },
+  {
+    "slug": "vw-1-4-tdi-pd",
+    "nombre": "1.4 TDI bomba-inyector (3 cilindros)",
+    "marca": "Volkswagen",
+    "codigos": "AMF, BAY, BNM, BNV, BMS",
+    "anios": "2001-2010",
+    "coches": "Polo IV (9N), Seat Ibiza 6L y 6J",
+    "tipo": "Correa seca",
+    "km": 90000,
+    "anos": null,
+    "km_severo": null,
+    "nota": "Hasta 2003 el plan pide 90.000 km; de 2004 a 2006 sube a 120.000 km y desde 2007 a 150.000 km. Si no sabes el año exacto del motor, usa 90.000 km.",
+    "fuentes": [
+      {
+        "titulo": "Haynes – Plan de mantenimiento VW Polo IV 2002-2012",
+        "url": "https://uk.haynes.com/pages/maintenance-plans-car-volkswagen-polo-mkiv-2002-2012"
+      },
+      {
+        "titulo": "Gates – Intervalos de distribución del grupo VAG",
+        "url": "https://www.techtips.ie/Gates/vag-timing-system-replacement-intervals.pdf"
+      }
+    ]
   }
 ]

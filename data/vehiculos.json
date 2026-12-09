@@ -105,6 +105,10 @@
         { "nombre": "C-Max II", "anios": "2012-2019", "motores": [
           { "nombre": "1.0 EcoBoost 100 / 125 CV", "motor": "ford-1-0-ecoboost" },
           { "nombre": "1.5 TDCi 95 / 120 CV (desde 2015)", "motor": "ford-1-5-tdci" }
+        ]},
+        { "nombre": "C-Max I", "anios": "2003-2010", "motores": [
+          { "nombre": "1.8 TDCi 115 CV", "motor": "ford-1-8-tdci" },
+          { "nombre": "1.6 Ti-VCT 115 CV", "motor": "ford-1-6-ti-vct" }
         ]}
       ]},
       { "modelo": "EcoSport", "generaciones": [
@@ -125,12 +129,22 @@
       { "modelo": "Focus", "generaciones": [
         { "nombre": "Focus III", "anios": "2012-2018", "motores": [
           { "nombre": "1.0 EcoBoost 100 / 125 CV", "motor": "ford-1-0-ecoboost" },
-          { "nombre": "1.5 TDCi 95 / 105 / 120 CV (desde 2014)", "motor": "ford-1-5-tdci" }
+          { "nombre": "1.5 TDCi 95 / 105 / 120 CV (desde 2014)", "motor": "ford-1-5-tdci" },
+          { "nombre": "1.6 Ti-VCT 105 / 125 CV", "motor": "ford-1-6-ti-vct" }
+        ]},
+        { "nombre": "Focus II", "anios": "2004-2011", "motores": [
+          { "nombre": "1.8 TDCi 115 CV", "motor": "ford-1-8-tdci" },
+          { "nombre": "1.6 Ti-VCT 115 CV", "motor": "ford-1-6-ti-vct" }
         ]}
       ]},
       { "modelo": "Kuga", "generaciones": [
         { "nombre": "Kuga II", "anios": "2013-2019", "motores": [
           { "nombre": "1.5 TDCi 120 CV (desde 2016)", "motor": "ford-1-5-tdci" }
+        ]}
+      ]},
+      { "modelo": "Mondeo", "generaciones": [
+        { "nombre": "Mondeo IV", "anios": "2007-2014", "motores": [
+          { "nombre": "1.8 TDCi 125 CV (hasta 2010)", "motor": "ford-1-8-tdci" }
         ]}
       ]}
     ]
@@ -274,10 +288,12 @@
     "modelos": [
       { "modelo": "Ibiza", "generaciones": [
         { "nombre": "Ibiza 6L", "anios": "2002-2008", "motores": [
-          { "nombre": "1.9 TDI 100 / 105 CV", "motor": "vw-1-9-tdi-pd" }
+          { "nombre": "1.9 TDI 100 / 105 CV", "motor": "vw-1-9-tdi-pd" },
+          { "nombre": "1.4 TDI 75 / 80 CV", "motor": "vw-1-4-tdi-pd" }
         ]},
         { "nombre": "Ibiza 6J", "anios": "2009-2015", "motores": [
-          { "nombre": "1.6 TDI 105 CV", "motor": "vw-1-6-tdi-cr" }
+          { "nombre": "1.6 TDI 105 CV", "motor": "vw-1-6-tdi-cr" },
+          { "nombre": "1.4 TDI 80 CV (hasta 2010)", "motor": "vw-1-4-tdi-pd" }
         ]}
       ]},
       { "modelo": "León", "generaciones": [
@@ -341,6 +357,9 @@
       { "modelo": "Polo", "generaciones": [
         { "nombre": "Polo 6R", "anios": "2009-2015", "motores": [
           { "nombre": "1.6 TDI 105 CV", "motor": "vw-1-6-tdi-cr" }
+        ]},
+        { "nombre": "Polo IV (9N)", "anios": "2002-2009", "motores": [
+          { "nombre": "1.4 TDI 70 / 75 / 80 CV", "motor": "vw-1-4-tdi-pd" }
         ]}
       ]},
       { "modelo": "Tiguan", "generaciones": [
