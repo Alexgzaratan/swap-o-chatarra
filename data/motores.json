@@ -470,5 +470,51 @@
         "url": "https://www.techtips.ie/Gates/vag-timing-system-replacement-intervals.pdf"
       }
     ]
+  },
+  {
+    "slug": "opel-1-9-cdti",
+    "nombre": "1.9 CDTI",
+    "marca": "Opel",
+    "codigos": "Z19DT, Z19DTH",
+    "anios": "2004-2010",
+    "coches": "Astra H, Vectra C, Signum, Zafira B",
+    "tipo": "Correa seca",
+    "km": 120000,
+    "anos": 6,
+    "km_severo": null,
+    "nota": "El de 120 CV (Z19DT) de modelo 2004 pide 120.000 km o 6 años. El de 150 CV (Z19DTH), y los dos desde el modelo 2005, suben a 150.000 km o 10 años. Usamos el más corto: si sabes que el tuyo es de 2005 en adelante, te vale el largo.",
+    "fuentes": [
+      {
+        "titulo": "Manual de taller Opel/Vauxhall – Intervalos Z19DT y Z19DTH",
+        "url": "https://workshop-manuals.com/vauxhall/corsa-c/j__engine_and_engine_aggregates/technical_service_bulletins/sluggish_power_loss/z19dt/h_z17dtl/h_engine_service_interval_modification/"
+      },
+      {
+        "titulo": "CompleteCar – Astra 2007 1.9 CDTi: 150.000 km o 10 años",
+        "url": "https://www.completecar.ie/askusanything/question/13067/When-to-change-an-Opel-Astras-timing-belt"
+      }
+    ]
+  },
+  {
+    "slug": "ford-2-0-tdci",
+    "nombre": "2.0 TDCi",
+    "marca": "Ford",
+    "codigos": "G6DA, G6DB, G6DC, G6DD, G6DG, IXDA, UFBB",
+    "anios": "2004-2014",
+    "coches": "Focus II, C-Max I, Mondeo IV",
+    "tipo": "Correa seca",
+    "km": 200000,
+    "anos": 10,
+    "km_severo": null,
+    "nota": "El plan pide 200.000 km o 10 años, lo que llegue antes. En los fabricados hasta julio de 2005 eran 240.000 km; usamos el intervalo más corto.",
+    "fuentes": [
+      {
+        "titulo": "Haynes – Plan de mantenimiento Ford C-Max 2003-2011",
+        "url": "https://uk.haynes.com/de/pages/maintenance-plans-car-ford-c-max-2003-2011"
+      },
+      {
+        "titulo": "CompleteCar – Mondeo 2014 2.0 TDCi: 200.000 km o 10 años",
+        "url": "https://www.completecar.ie/askusanything/question/16166/when-to-change-my-mondeos-timing-belt"
+      }
+    ]
   }
 ]

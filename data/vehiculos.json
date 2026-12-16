@@ -108,7 +108,8 @@
         ]},
         { "nombre": "C-Max I", "anios": "2003-2010", "motores": [
           { "nombre": "1.8 TDCi 115 CV", "motor": "ford-1-8-tdci" },
-          { "nombre": "1.6 Ti-VCT 115 CV", "motor": "ford-1-6-ti-vct" }
+          { "nombre": "1.6 Ti-VCT 115 CV", "motor": "ford-1-6-ti-vct" },
+          { "nombre": "2.0 TDCi 136 CV", "motor": "ford-2-0-tdci" }
         ]}
       ]},
       { "modelo": "EcoSport", "generaciones": [
@@ -134,7 +135,8 @@
         ]},
         { "nombre": "Focus II", "anios": "2004-2011", "motores": [
           { "nombre": "1.8 TDCi 115 CV", "motor": "ford-1-8-tdci" },
-          { "nombre": "1.6 Ti-VCT 115 CV", "motor": "ford-1-6-ti-vct" }
+          { "nombre": "1.6 Ti-VCT 115 CV", "motor": "ford-1-6-ti-vct" },
+          { "nombre": "2.0 TDCi 136 CV", "motor": "ford-2-0-tdci" }
         ]}
       ]},
       { "modelo": "Kuga", "generaciones": [
@@ -144,7 +146,8 @@
       ]},
       { "modelo": "Mondeo", "generaciones": [
         { "nombre": "Mondeo IV", "anios": "2007-2014", "motores": [
-          { "nombre": "1.8 TDCi 125 CV (hasta 2010)", "motor": "ford-1-8-tdci" }
+          { "nombre": "1.8 TDCi 125 CV (hasta 2010)", "motor": "ford-1-8-tdci" },
+          { "nombre": "2.0 TDCi 136 / 140 CV", "motor": "ford-2-0-tdci" }
         ]}
       ]}
     ]
@@ -166,6 +169,9 @@
     "marca": "Opel",
     "modelos": [
       { "modelo": "Astra", "generaciones": [
+        { "nombre": "Astra H", "anios": "2004-2009", "motores": [
+          { "nombre": "1.9 CDTI 120 / 150 CV", "motor": "opel-1-9-cdti" }
+        ]},
         { "nombre": "Astra J", "anios": "2009-2015", "motores": [
           { "nombre": "2.0 CDTI 160 CV (desde 2010)", "motor": "opel-2-0-cdti-a20dth" },
           { "nombre": "1.7 CDTI 110 / 125 / 130 CV", "motor": "opel-1-7-cdti" }
@@ -184,6 +190,21 @@
       { "modelo": "Meriva", "generaciones": [
         { "nombre": "Meriva B", "anios": "2010-2017", "motores": [
           { "nombre": "1.7 CDTI 100 / 110 / 130 CV", "motor": "opel-1-7-cdti" }
+        ]}
+      ]},
+      { "modelo": "Signum", "generaciones": [
+        { "nombre": "Signum", "anios": "2003-2008", "motores": [
+          { "nombre": "1.9 CDTI 120 / 150 CV (desde 2004)", "motor": "opel-1-9-cdti" }
+        ]}
+      ]},
+      { "modelo": "Vectra", "generaciones": [
+        { "nombre": "Vectra C", "anios": "2002-2008", "motores": [
+          { "nombre": "1.9 CDTI 120 / 150 CV (desde 2004)", "motor": "opel-1-9-cdti" }
+        ]}
+      ]},
+      { "modelo": "Zafira", "generaciones": [
+        { "nombre": "Zafira B", "anios": "2005-2010", "motores": [
+          { "nombre": "1.9 CDTI 120 / 150 CV", "motor": "opel-1-9-cdti" }
         ]}
       ]}
     ]

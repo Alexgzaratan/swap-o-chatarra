@@ -3040,5 +3040,470 @@
     "url": "https://www.br-performance.lu/en-lu/chiptuning/1-cars/5-bmw/508-serie-1/3855-f2x-2011-2015/5670-116d-2-0d"
    }
   ]
+ },
+ {
+  "slug": "opel-1-9-cdti-150",
+  "nombre": "1.9 CDTI 150 CV",
+  "marca": "Opel",
+  "tipo": "Diésel",
+  "codigos": "Z19DTH",
+  "anios": "2004-2010",
+  "coches": "Astra H, Vectra C, Signum, Zafira B",
+  "cv": 150,
+  "nm": 320,
+  "cv1": [
+   188,
+   190
+  ],
+  "nm1": [
+   398,
+   400
+  ],
+  "distribucion": "opel-1-9-cdti",
+  "nota": "Motor de origen Fiat, de 16 válvulas. Antes de reprogramar, revisa las mariposas de admisión, el embrague y el volante bimasa.",
+  "fuentes": [
+   {
+    "titulo": "Chiptuning Reseller – Astra H 1.9 CDTI 16V 150",
+    "url": "https://chiptuningreseller.com/chip-tuning/cars/opel/astra/767-h-2004-2009/3543-19-cdti-16v/3543"
+   },
+   {
+    "titulo": "Less and More – Astra H 1.9 CDTi 150",
+    "url": "https://lessandmore.file-service.com/tuning-specs/opel/astra/h-2004-2009/19-cdti-150hp"
+   }
+  ]
+ },
+ {
+  "slug": "opel-1-9-cdti-120",
+  "nombre": "1.9 CDTI 120 CV",
+  "marca": "Opel",
+  "tipo": "Diésel",
+  "codigos": "Z19DT",
+  "anios": "2004-2010",
+  "coches": "Astra H, Vectra C, Signum, Zafira B",
+  "cv": 120,
+  "nm": 280,
+  "cv1": [
+   150,
+   150
+  ],
+  "nm1": [
+   340,
+   360
+  ],
+  "distribucion": "opel-1-9-cdti",
+  "nota": "Es la versión de 8 válvulas. Las dos fuentes coinciden en potencia. Si no sabes cuándo se cambió la correa, hazlo antes de la repro.",
+  "fuentes": [
+   {
+    "titulo": "ByteFLASH – Signum 1.9 CDTi 120",
+    "url": "https://byteflash.co.uk/tuning-files/opel/signum/2003-2008/1-9-cdti-120hp/"
+   },
+   {
+    "titulo": "Active Motion Performance – Astra H 1.9 CDTi 120",
+    "url": "https://activemotion-performance.file-service.com/en/tuning-specs/opel/astra/h-2004-2009/19-cdti-120hp"
+   }
+  ]
+ },
+ {
+  "slug": "ford-2-0-tdci-136",
+  "nombre": "2.0 TDCi 136 CV",
+  "marca": "Ford",
+  "tipo": "Diésel",
+  "codigos": "G6DA",
+  "anios": "2004-2011",
+  "coches": "Focus II, C-Max I",
+  "cv": 136,
+  "nm": 320,
+  "cv1": [
+   172,
+   175
+  ],
+  "nm1": [
+   397,
+   400
+  ],
+  "distribucion": "ford-2-0-tdci",
+  "nota": "Es el 2.0 desarrollado con PSA. Revisa embrague y volante bimasa antes de subir el par.",
+  "fuentes": [
+   {
+    "titulo": "Chiptuning Reseller – Focus II 2.0 TDCi 136",
+    "url": "https://chiptuningreseller.com/chip-tuning/cars/ford/focus/mk2-2004-2010/20-tdci/1920"
+   },
+   {
+    "titulo": "ND Auto Repairs – Focus 2004-2010 2.0 TDCi 136",
+    "url": "https://ndautorepairs.co.uk/remapping/ford-focus-2004-2010-2-0-tdci-136hp/"
+   }
+  ]
+ },
+ {
+  "slug": "ford-2-0-tdci-140",
+  "nombre": "2.0 TDCi 140 CV",
+  "marca": "Ford",
+  "tipo": "Diésel",
+  "codigos": "UFBB",
+  "anios": "2007-2016",
+  "coches": "Mondeo IV, S-Max I, Kuga I y II, Focus III",
+  "cv": 140,
+  "nm": 320,
+  "cv1": [
+   175,
+   189
+  ],
+  "nm1": [
+   400,
+   414
+  ],
+  "distribucion": "ford-2-0-tdci",
+  "nota": "Las fuentes se separan 14 CV: pide al taller una medición en banco. El filtro de partículas debe seguir activo.",
+  "fuentes": [
+   {
+    "titulo": "Chiptuning Reseller – Mondeo 2010-2014 2.0 TDCi 140",
+    "url": "https://chiptuningreseller.com/chip-tuning/cars/ford/mondeo/2010-2014/20-tdci/2028"
+   },
+   {
+    "titulo": "ByteFLASH – Kuga 2008-2013 2.0 TDCi 140",
+    "url": "https://byteflash.co.uk/tuning-files/ford/kuga/2008-2013/2-0-tdci-140hp/"
+   }
+  ]
+ },
+ {
+  "slug": "psa-1-4-hdi-68",
+  "nombre": "1.4 HDi 68 CV",
+  "marca": "Peugeot / Citroën",
+  "tipo": "Diésel",
+  "codigos": "DV4TD (8HX)",
+  "anios": "2001-2012",
+  "coches": "Peugeot 206, 207; Citroën C3 I",
+  "cv": 68,
+  "nm": 160,
+  "cv1": [
+   90,
+   90
+  ],
+  "nm1": [
+   210,
+   210
+  ],
+  "distribucion": null,
+  "nota": "Motor pequeño y de poco consumo. Las dos fuentes dan la misma cifra. Lleva correa de distribución: comprueba cuándo se cambió.",
+  "fuentes": [
+   {
+    "titulo": "Chiptuning Reseller – 207 1.4 HDi 68",
+    "url": "https://chiptuningreseller.com/chip-tuning/cars/peugeot/207/2006-2015/14-hdi/3767"
+   },
+   {
+    "titulo": "ByteFLASH – 206 1.4 HDi 68",
+    "url": "https://byteflash.co.uk/tuning-files/peugeot/206/all/1-4-hdi-8v-68hp/"
+   }
+  ]
+ },
+ {
+  "slug": "vw-2-0-tdi-cr-170",
+  "nombre": "2.0 TDI CR 170 CV",
+  "marca": "Volkswagen / Seat / Skoda",
+  "tipo": "Diésel",
+  "codigos": "CBBB",
+  "anios": "2008-2014",
+  "coches": "Golf VI GTD, León II FR, Octavia II RS, Passat B7",
+  "cv": 170,
+  "nm": 350,
+  "cv1": [
+   205,
+   207
+  ],
+  "nm1": [
+   422,
+   430
+  ],
+  "distribucion": "vw-2-0-tdi-common-rail",
+  "nota": "Es el common rail, no el bomba-inyector de 170 CV anterior. Revisa embrague y volante bimasa. El filtro de partículas debe seguir activo.",
+  "fuentes": [
+   {
+    "titulo": "Chiptuning Reseller – Golf VI GTD 2.0 TDI 170",
+    "url": "https://chiptuningreseller.com/chip-tuning/cars/volkswagen/golf/golf-vi-2008-2012/20-tdi-gtd/5097"
+   },
+   {
+    "titulo": "ByteFLASH – Passat B6 2.0 TDI CR 170",
+    "url": "https://byteflash.co.uk/tuning-files/volkswagen/passat-magotan/b6-2005-2010/2-0-tdi-cr-170hp/"
+   }
+  ]
+ },
+ {
+  "slug": "hyundai-1-7-crdi-115",
+  "nombre": "1.7 CRDi 115 CV",
+  "marca": "Hyundai / Kia",
+  "tipo": "Diésel",
+  "codigos": "D4FD (U2)",
+  "anios": "2010-2015",
+  "coches": "Hyundai ix35, i40; Kia Sportage III",
+  "cv": 115,
+  "nm": 260,
+  "cv1": [
+   148,
+   150
+  ],
+  "nm1": [
+   308,
+   310
+  ],
+  "distribucion": null,
+  "nota": "Lleva cadena de distribución. Cambia el aceite a su hora y mantén activo el filtro de partículas.",
+  "fuentes": [
+   {
+    "titulo": "Chiptuning Reseller – i40 1.7 CRDi 115",
+    "url": "https://chiptuningreseller.com/chip-tuning/cars/hyundai/i-40/2011/17-crdi/2201"
+   },
+   {
+    "titulo": "ByteFLASH – ix35 1.7 CRDi 116",
+    "url": "https://byteflash.co.uk/tuning-files/hyundai/ix35/2009/1-7-crdi-116hp/"
+   }
+  ]
+ },
+ {
+  "slug": "renault-1-5-dci-86",
+  "nombre": "1.5 dCi 86 CV",
+  "marca": "Renault",
+  "tipo": "Diésel",
+  "codigos": "K9K",
+  "anios": "2005-2012",
+  "coches": "Clio III",
+  "cv": 86,
+  "nm": 200,
+  "cv1": [
+   104,
+   110
+  ],
+  "nm1": [
+   248,
+   260
+  ],
+  "distribucion": "renault-1-5-dci-k9k",
+  "nota": "Ganancia moderada. Antes de reprogramar, comprueba el historial de aceite: los cojinetes de biela son el punto débil del K9K.",
+  "fuentes": [
+   {
+    "titulo": "Chiptuning Reseller – Clio III 1.5 dCi 86",
+    "url": "https://chiptuningreseller.com/chip-tuning/cars/renault/clio/clio-3-092005-102012/15-dci/4199"
+   },
+   {
+    "titulo": "ByteFLASH – Clio 2005-2012 1.5 dCi 86",
+    "url": "https://byteflash.co.uk/tuning-files/renault/clio/2005-2012/1-5-dci-86hp/"
+   }
+  ]
+ },
+ {
+  "slug": "psa-1-2-puretech-100",
+  "nombre": "1.2 PureTech 100 CV",
+  "marca": "Peugeot",
+  "tipo": "Gasolina",
+  "codigos": "EB2",
+  "anios": "2019-2022",
+  "coches": "Peugeot 208 II, 2008 II",
+  "cv": 100,
+  "nm": 205,
+  "cv1": [
+   139,
+   150
+  ],
+  "nm1": [
+   244,
+   270
+  ],
+  "distribucion": "stellantis-1-2-puretech",
+  "nota": "Lleva correa bañada en aceite: revisa su estado antes de reprogramar. Las fuentes difieren bastante, así que pide medición en banco.",
+  "fuentes": [
+   {
+    "titulo": "Chiptuning Reseller – 208 II 1.2 PureTech 100",
+    "url": "https://chiptuningreseller.com/chip-tuning/cars/peugeot/208/102019/12-puretech-gpf/20248"
+   },
+   {
+    "titulo": "ByteFLASH – 208 2019 1.2 PureTech 100",
+    "url": "https://byteflash.co.uk/tuning-files/peugeot/208/2019/1-2-puretech-100hp/"
+   }
+  ]
+ },
+ {
+  "slug": "ford-1-0-ecoboost-100",
+  "nombre": "1.0 EcoBoost 100 CV",
+  "marca": "Ford",
+  "tipo": "Gasolina",
+  "codigos": "EcoBoost 1.0",
+  "anios": "2012-2021",
+  "coches": "Fiesta VI y VII, Focus III y IV, B-Max, C-Max II",
+  "cv": 100,
+  "nm": 170,
+  "cv1": [
+   145,
+   150
+  ],
+  "nm1": [
+   240,
+   245
+  ],
+  "distribucion": "ford-1-0-ecoboost",
+  "nota": "Se acerca a las cifras del 125 CV reprogramado. Antes, revisa la correa y el circuito de refrigeración, sus puntos delicados.",
+  "fuentes": [
+   {
+    "titulo": "Chiptuning Reseller – Focus IV 1.0 EcoBoost 100",
+    "url": "https://chiptuningreseller.com/chip-tuning/cars/ford/focus/mk4-2018/10t-ecoboost/1952"
+   },
+   {
+    "titulo": "ByteFLASH – Fiesta 2017 1.0 EcoBoost 100",
+    "url": "https://byteflash.co.uk/tuning-files/ford/fiesta/mk8-2017/1-0t-ecoboost-100hp/"
+   }
+  ]
+ },
+ {
+  "slug": "vw-1-2-tsi-110",
+  "nombre": "1.2 TSI 110 CV",
+  "marca": "Volkswagen / Seat",
+  "tipo": "Gasolina",
+  "codigos": "CYVB (EA211)",
+  "anios": "2014-2017",
+  "coches": "Golf VII, León III",
+  "cv": 110,
+  "nm": 175,
+  "cv1": [
+   130,
+   140
+  ],
+  "nm1": [
+   215,
+   240
+  ],
+  "distribucion": null,
+  "nota": "Es el 1.2 TSI moderno, con correa en vez de cadena. Las fuentes difieren: quédate con la cifra baja como referencia.",
+  "fuentes": [
+   {
+    "titulo": "Chiptuning Reseller – Golf VII 1.2 TSI 110",
+    "url": "https://chiptuningreseller.com/chip-tuning/cars/volkswagen/golf/golf-vii-mk1-2012-2017/12-tsi/19626"
+   },
+   {
+    "titulo": "ECU Tech – Golf Sportsvan 1.2 TSI 110",
+    "url": "https://ecutech.file-service.com/account/en/specs-pages/volkswagen/golf-sportsvan/2014-g/12-tsi-110hp"
+   }
+  ]
+ },
+ {
+  "slug": "mercedes-180-cdi-109-om607",
+  "nombre": "180 CDI 109 CV (1.5)",
+  "marca": "Mercedes-Benz",
+  "tipo": "Diésel",
+  "codigos": "OM607",
+  "anios": "2012-2015",
+  "coches": "Clase A W176",
+  "cv": 109,
+  "nm": 260,
+  "cv1": [
+   135,
+   135
+  ],
+  "nm1": [
+   310,
+   310
+  ],
+  "distribucion": null,
+  "nota": "Es el 1.5 de origen Renault. También hubo un 180 CDI de 1.8 litros con 109 CV: mira la cilindrada antes de pedir presupuesto.",
+  "fuentes": [
+   {
+    "titulo": "CSC Motors – Clase A W176 A180 CDI 1.5 109",
+    "url": "https://www.cscmotors.com/remapping-stats/Mercedes-Benz/a-class/w176-2012-2015/a180-cdi-1500cc-109hp-3340"
+   },
+   {
+    "titulo": "ByteFLASH – Clase A W176 180 CDI 1.5 109",
+    "url": "https://byteflash.co.uk/tuning-files/mercedes/a/w176-2012-2015/180-cdi-1500cc-109hp/"
+   }
+  ]
+ },
+ {
+  "slug": "hyundai-2-0-crdi-136",
+  "nombre": "2.0 CRDi 136 CV",
+  "marca": "Hyundai / Kia",
+  "tipo": "Diésel",
+  "codigos": "Familia R",
+  "anios": "2010-2015",
+  "coches": "Hyundai ix35; Kia Sportage III",
+  "cv": 136,
+  "nm": 320,
+  "cv1": [
+   170,
+   174
+  ],
+  "nm1": [
+   410,
+   414
+  ],
+  "distribucion": null,
+  "nota": "Mucho par extra para el embrague: revísalo antes si el coche tiene muchos kilómetros. El filtro de partículas debe seguir activo.",
+  "fuentes": [
+   {
+    "titulo": "Chiptuning Reseller – Sportage III 2.0 CRDi 136",
+    "url": "https://chiptuningreseller.com/chip-tuning/cars/kia/sportage/529-iii-2010-2016/2473-20-crdi/2473"
+   },
+   {
+    "titulo": "ByteFLASH – Sportage 2010-2016 2.0 CRDi 136",
+    "url": "https://byteflash.co.uk/tuning-files/kia/sportage/2010-2016/2-0-crdi-136hp/"
+   }
+  ]
+ },
+ {
+  "slug": "ford-1-6-tdci-109",
+  "nombre": "1.6 TDCi 109 CV",
+  "marca": "Ford",
+  "tipo": "Diésel",
+  "codigos": "G8DA, G8DB",
+  "anios": "2004-2011",
+  "coches": "Focus II, C-Max I",
+  "cv": 109,
+  "nm": 240,
+  "cv1": [
+   140,
+   141
+  ],
+  "nm1": [
+   315,
+   315
+  ],
+  "distribucion": "psa-1-6-hdi-dv6",
+  "nota": "Es el mismo bloque DV6 de PSA. Revisa arandelas de inyectores y engrase del turbo antes de reprogramar.",
+  "fuentes": [
+   {
+    "titulo": "Chiptuning Reseller – Focus II 1.6 TDCi 109",
+    "url": "https://chiptuningreseller.com/chip-tuning/cars/ford/focus/364-ii-2004-2010/1917-16-tdci/1917"
+   },
+   {
+    "titulo": "Dyno-ChiptuningFiles – C-Max 1.6 TDCi 109",
+    "url": "https://dyno-chiptuningfiles.com/chiptuning-file/ford-c-max-16-tdci-109hp"
+   }
+  ]
+ },
+ {
+  "slug": "vw-2-0-tfsi-200",
+  "nombre": "2.0 TFSI 200 CV",
+  "marca": "Volkswagen / Seat / Skoda",
+  "tipo": "Gasolina",
+  "codigos": "EA113 / EA888",
+  "anios": "2004-2013",
+  "coches": "Golf V GTI, León II FR, Octavia II RS",
+  "cv": 200,
+  "nm": 280,
+  "cv1": [
+   243,
+   250
+  ],
+  "nm1": [
+   360,
+   363
+  ],
+  "distribucion": null,
+  "nota": "Hubo dos motores con esta potencia: el primero lleva correa y el posterior cadena. En el primero, revisa el empujador de la bomba de alta presión.",
+  "fuentes": [
+   {
+    "titulo": "Chiptuning Reseller – Golf V GTI 2.0 TFSI 200",
+    "url": "https://chiptuningreseller.com/chip-tuning/cars/volkswagen/golf/golf-v-2003-2008/20-tfsi-gti/5069"
+   },
+   {
+    "titulo": "Less and More – Golf 5 GTI 2.0 TFSI 200",
+    "url": "https://lessandmore.file-service.com/tuning-specs/volkswagen/golf/golf-5-2003-2008/20-tfsi-gti-200hp"
+   }
+  ]
  }
 ]
