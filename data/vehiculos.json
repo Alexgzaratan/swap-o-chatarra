@@ -1,5 +1,20 @@
 [
   {
+    "marca": "Alfa Romeo",
+    "modelos": [
+      { "modelo": "147", "generaciones": [
+        { "nombre": "147", "anios": "2000-2010", "motores": [
+          { "nombre": "1.9 JTD / JTDm 115-150 CV", "motor": "fiat-1-9-jtd-multijet" }
+        ]}
+      ]},
+      { "modelo": "GT", "generaciones": [
+        { "nombre": "GT", "anios": "2003-2010", "motores": [
+          { "nombre": "1.9 JTDm 150 CV", "motor": "fiat-1-9-jtd-multijet" }
+        ]}
+      ]}
+    ]
+  },
+  {
     "marca": "Audi",
     "modelos": [
       { "modelo": "A3", "generaciones": [
@@ -29,6 +44,9 @@
         ]},
         { "nombre": "C3 III", "anios": "2016-2022", "motores": [
           { "nombre": "1.2 PureTech 68 / 82 / 110 CV", "motor": "stellantis-1-2-puretech" }
+        ]},
+        { "nombre": "C3 I", "anios": "2002-2009", "motores": [
+          { "nombre": "1.4 HDi 68 CV", "motor": "psa-1-4-hdi-dv4" }
         ]}
       ]},
       { "modelo": "C3 Aircross", "generaciones": [
@@ -85,6 +103,11 @@
           { "nombre": "1.6 Multijet 120 CV", "motor": "fiat-1-6-multijet" }
         ]}
       ]},
+      { "modelo": "Stilo", "generaciones": [
+        { "nombre": "Stilo", "anios": "2001-2010", "motores": [
+          { "nombre": "1.9 JTD / Multijet 100-150 CV", "motor": "fiat-1-9-jtd-multijet" }
+        ]}
+      ]},
       { "modelo": "Tipo", "generaciones": [
         { "nombre": "Tipo II", "anios": "2015-2020", "motores": [
           { "nombre": "1.6 Multijet 120 CV", "motor": "fiat-1-6-multijet" }
@@ -125,6 +148,9 @@
         { "nombre": "Fiesta VII", "anios": "2017-2019", "motores": [
           { "nombre": "1.0 EcoBoost 100 / 125 / 140 CV", "motor": "ford-1-0-ecoboost" },
           { "nombre": "1.5 TDCi 85 CV (hasta 2020)", "motor": "ford-1-5-tdci" }
+        ]},
+        { "nombre": "Fiesta V", "anios": "2002-2008", "motores": [
+          { "nombre": "1.4 TDCi 68 CV", "motor": "psa-1-4-hdi-dv4" }
         ]}
       ]},
       { "modelo": "Focus", "generaciones": [
@@ -212,9 +238,15 @@
   {
     "marca": "Peugeot",
     "modelos": [
+      { "modelo": "206", "generaciones": [
+        { "nombre": "206", "anios": "1998-2009", "motores": [
+          { "nombre": "1.4 HDi 68 CV (desde 2001)", "motor": "psa-1-4-hdi-dv4" }
+        ]}
+      ]},
       { "modelo": "207", "generaciones": [
         { "nombre": "207", "anios": "2006-2012", "motores": [
-          { "nombre": "1.6 HDi 90 / 110 CV", "motor": "psa-1-6-hdi-dv6" }
+          { "nombre": "1.6 HDi 90 / 110 CV", "motor": "psa-1-6-hdi-dv6" },
+          { "nombre": "1.4 HDi 68 CV", "motor": "psa-1-4-hdi-dv4" }
         ]}
       ]},
       { "modelo": "208", "generaciones": [
@@ -231,7 +263,8 @@
       { "modelo": "307", "generaciones": [
         { "nombre": "307", "anios": "2004-2008", "motores": [
           { "nombre": "1.6 HDi 90 / 110 CV", "motor": "psa-1-6-hdi-dv6" },
-          { "nombre": "2.0 HDi 136 CV", "motor": "psa-2-0-hdi-dw10" }
+          { "nombre": "2.0 HDi 136 CV", "motor": "psa-2-0-hdi-dw10" },
+          { "nombre": "1.4 HDi 68 CV", "motor": "psa-1-4-hdi-dv4" }
         ]}
       ]},
       { "modelo": "308", "generaciones": [
@@ -344,6 +377,34 @@
         ]},
         { "nombre": "Octavia III", "anios": "2013-2020", "motores": [
           { "nombre": "2.0 TDI 150 / 184 CV", "motor": "vw-2-0-tdi-common-rail" }
+        ]}
+      ]}
+    ]
+  },
+  {
+    "marca": "Toyota",
+    "modelos": [
+      { "modelo": "Avensis", "generaciones": [
+        { "nombre": "Avensis I (T22)", "anios": "1997-2003", "motores": [
+          { "nombre": "2.0 D-4D 110 CV (desde 1999)", "motor": "toyota-2-0-d-4d-1cd" }
+        ]},
+        { "nombre": "Avensis II (T25)", "anios": "2003-2008", "motores": [
+          { "nombre": "2.0 D-4D 116 CV (hasta 2006)", "motor": "toyota-2-0-d-4d-1cd" }
+        ]}
+      ]},
+      { "modelo": "Corolla", "generaciones": [
+        { "nombre": "Corolla E12", "anios": "2002-2007", "motores": [
+          { "nombre": "2.0 D-4D 90 / 116 CV", "motor": "toyota-2-0-d-4d-1cd" }
+        ]}
+      ]},
+      { "modelo": "Corolla Verso", "generaciones": [
+        { "nombre": "Corolla Verso", "anios": "2004-2009", "motores": [
+          { "nombre": "2.0 D-4D 116 CV", "motor": "toyota-2-0-d-4d-1cd" }
+        ]}
+      ]},
+      { "modelo": "RAV4", "generaciones": [
+        { "nombre": "RAV4 II", "anios": "2000-2005", "motores": [
+          { "nombre": "2.0 D-4D 116 CV (desde 2001)", "motor": "toyota-2-0-d-4d-1cd" }
         ]}
       ]}
     ]

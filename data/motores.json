@@ -516,5 +516,86 @@
         "url": "https://www.completecar.ie/askusanything/question/16166/when-to-change-my-mondeos-timing-belt"
       }
     ]
+  },
+  {
+    "slug": "psa-1-4-hdi-dv4",
+    "nombre": "1.4 HDi / 1.4 TDCi (DV4)",
+    "marca": "Peugeot / Citroën / Ford",
+    "codigos": "DV4TD (8HX, 8HZ), F6JA, F6JB",
+    "anios": "2001-2012",
+    "coches": "Peugeot 206, 207, 307; Citroën C3 I; Ford Fiesta V",
+    "tipo": "Correa seca",
+    "km": 200000,
+    "anos": 10,
+    "km_severo": null,
+    "nota": "Peugeot y Citroën piden 240.000 km o 10 años. Ford bajó el 1.4 TDCi a 200.000 km desde agosto de 2005; usamos el intervalo más corto.",
+    "fuentes": [
+      {
+        "titulo": "Haynes – Peugeot 307 2001-2012 Maintenance Plans",
+        "url": "https://uk.haynes.com/pages/maintenance-plans-car-peugeot-307-2001-2012"
+      },
+      {
+        "titulo": "AD.fr – Courroie de distribution 206: quand la changer et à quel prix",
+        "url": "https://www.ad.fr/guides/guide-conseil/distribution/courroie-de-distribution-206-quand-la-changer-et-a-quel-prix"
+      },
+      {
+        "titulo": "Haynes – Ford Fiesta Mk V 2002-2008 Maintenance Plans",
+        "url": "https://uk.haynes.com/de/pages/maintenance-plans-car-ford-fiesta-mk-v-2002-2008"
+      }
+    ]
+  },
+  {
+    "slug": "toyota-2-0-d-4d-1cd",
+    "nombre": "2.0 D-4D (1CD-FTV)",
+    "marca": "Toyota",
+    "codigos": "1CD-FTV",
+    "anios": "1999-2009",
+    "coches": "Avensis T22 y T25, Corolla E12, Corolla Verso, RAV4 II",
+    "tipo": "Correa seca",
+    "km": 100000,
+    "anos": null,
+    "km_severo": null,
+    "nota": "Toyota pide 100.000 km; no hay límite en años contrastado. Desde 2006 el 2.0 D-4D de 126 CV (1AD) lleva cadena y no entra aquí.",
+    "fuentes": [
+      {
+        "titulo": "auto-abc.eu – Toyota Avensis 2000 2.0 D4-D (T22, 1CD-FTV)",
+        "url": "https://www.auto-abc.eu/Toyota-Avensis/v3395-2000"
+      },
+      {
+        "titulo": "auto-abc.eu – Toyota Avensis 2003 2.0 D-4D (1CD-FTV)",
+        "url": "https://www.auto-abc.eu/Toyota-Avensis/v3467-2003"
+      },
+      {
+        "titulo": "NTN-SNR KD469.14 – instrucciones de montaje (ES)",
+        "url": "https://www.ntn-snr.com/sites/default/files/2017-04/kd469.14_preconisations_montage_demontage_es.pdf"
+      }
+    ]
+  },
+  {
+    "slug": "fiat-1-9-jtd-multijet",
+    "nombre": "1.9 JTD / 1.9 Multijet",
+    "marca": "Fiat / Alfa Romeo",
+    "codigos": "192A9000, 192A1000, 192B4000, 192A5000, 937A5000, 937A4000, 192B1000",
+    "anios": "2000-2011",
+    "coches": "Fiat Stilo; Alfa Romeo 147, GT",
+    "tipo": "Correa seca",
+    "km": 120000,
+    "anos": 5,
+    "km_severo": null,
+    "nota": "Según versión son 120.000 o 150.000 km, siempre con 5 años; usamos el intervalo más corto. En uso severo el plazo baja a 3 o 4 años.",
+    "fuentes": [
+      {
+        "titulo": "Haynes – Fiat Stilo 2001-2010 Maintenance Plans",
+        "url": "https://uk.haynes.com/pages/maintenance-plans-car-fiat-stilo-2001-2010"
+      },
+      {
+        "titulo": "Haynes – Alfa Romeo 147 2000-2011 Maintenance Plans",
+        "url": "https://uk.haynes.com/pages/maintenance-plans-car-alfa-romeo-147-2000-2011"
+      },
+      {
+        "titulo": "Alfa Workshop – Alfa Romeo timing belts",
+        "url": "https://alfaworkshop.co.uk/alfa_romeo_timing_belts.shtml"
+      }
+    ]
   }
 ]

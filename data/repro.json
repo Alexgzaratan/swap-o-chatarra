@@ -1312,7 +1312,7 @@
   "tipo": "Diésel",
   "codigos": "N47D20",
   "anios": "2007-2015",
-  "coches": "Serie 1 E87 (restyling), Serie 1 F20",
+  "coches": "Serie 1 E87 (restyling), Serie 1 F20, Serie 3 E90 (318d)",
   "cv": 143,
   "nm": 320,
   "cv1": [
@@ -1870,7 +1870,7 @@
   "tipo": "Diésel",
   "codigos": "N47D20C",
   "anios": "2007-2012",
-  "coches": "Serie 1 E87 (restyling), Serie 3 E90 (320d), X1 E84 (20d)",
+  "coches": "Serie 1 E87 (restyling), Serie 3 E90 (320d), X1 E84 (20d), Serie 5 E60 (520d)",
   "cv": 177,
   "nm": 350,
   "cv1": [
@@ -3183,7 +3183,7 @@
    210,
    210
   ],
-  "distribucion": null,
+  "distribucion": "psa-1-4-hdi-dv4",
   "nota": "Motor pequeño y de poco consumo. Las dos fuentes dan la misma cifra. Lleva correa de distribución: comprueba cuándo se cambió.",
   "fuentes": [
    {
@@ -3503,6 +3503,471 @@
    {
     "titulo": "Less and More – Golf 5 GTI 2.0 TFSI 200",
     "url": "https://lessandmore.file-service.com/tuning-specs/volkswagen/golf/golf-5-2003-2008/20-tfsi-gti-200hp"
+   }
+  ]
+ },
+ {
+  "slug": "vw-1-4-tsi-140-act",
+  "nombre": "1.4 TSI 140 CV (ACT)",
+  "marca": "Volkswagen / Seat / Audi",
+  "tipo": "Gasolina",
+  "codigos": "EA211 (CHPA, CPTA)",
+  "anios": "2012-2014",
+  "coches": "Golf VII, León III, A3 8V",
+  "cv": 140,
+  "nm": 250,
+  "cv1": [
+   165,
+   175
+  ],
+  "nm1": [
+   295,
+   320
+  ],
+  "distribucion": null,
+  "nota": "Motor de correa. La versión ACT desconecta dos cilindros con poca carga. Desde 2014 la sustituye la de 150 CV.",
+  "fuentes": [
+   {
+    "titulo": "Chiptuningreseller – VW Golf VII 1.4 TSI ACT CHPA-CPTA 140 CV",
+    "url": "https://chiptuningreseller.com/chip-tuning/cars/volkswagen/golf/golf-vii-mk1-2012-2017/14-tsi-chpa-cpta/5106"
+   },
+   {
+    "titulo": "Less and More (file-service) – VW Golf 7 1.4 TSI 140hp",
+    "url": "https://lessandmore.file-service.com/tuning-specs/volkswagen/golf/golf-7-2012-2016/14-tsi-140hp"
+   }
+  ]
+ },
+ {
+  "slug": "vw-1-4-tsi-160",
+  "nombre": "1.4 TSI 160 CV (twincharger)",
+  "marca": "Volkswagen",
+  "tipo": "Gasolina",
+  "codigos": "EA111 (CAVD, CTHD)",
+  "anios": "2008-2014",
+  "coches": "Golf VI, Scirocco III, Beetle",
+  "cv": 160,
+  "nm": 240,
+  "cv1": [
+   198,
+   200
+  ],
+  "nm1": [
+   298,
+   300
+  ],
+  "distribucion": null,
+  "nota": "Lleva turbo y compresor. Es de cadena: revisa el tensor y que no haga ruido en frío antes de reprogramar.",
+  "fuentes": [
+   {
+    "titulo": "Chiptuningreseller – VW Golf VI 1.4 TSI CTHD-CTKA 160 CV",
+    "url": "https://chiptuningreseller.com/chip-tuning/cars/volkswagen/golf/golf-vi-2008-2012/14-tsi-cthd-ctka/19625"
+   },
+   {
+    "titulo": "Byteflash – VW Scirocco 1.4 TSI 160hp CTHD-CTKA",
+    "url": "https://byteflash.co.uk/tuning-files/volkswagen/scirocco/2008-2014/1-4-tsi-160hp-cthd-ctka/"
+   }
+  ]
+ },
+ {
+  "slug": "vw-1-6-tdi-120",
+  "nombre": "1.6 TDI 120 CV",
+  "marca": "Volkswagen / Skoda",
+  "tipo": "Diésel",
+  "codigos": "EA288 (DCXA)",
+  "anios": "2014-2019",
+  "coches": "VW Passat B8 (2014-2019), Skoda Superb III (2015-2019)",
+  "cv": 120,
+  "nm": 250,
+  "cv1": [
+   150,
+   150
+  ],
+  "nm1": [
+   330,
+   330
+  ],
+  "distribucion": null,
+  "nota": "Motor de correa. Con la repro, revisa antes el filtro de partículas y la EGR: tienen que estar en buen estado.",
+  "fuentes": [
+   {
+    "titulo": "ECUtech (file-service) – VW Passat B8 1.6 TDI CR 120hp",
+    "url": "https://ecutech.file-service.com/account/en/specs-pages/volkswagen/passat-magotan/b8-2014-2019/16-tdi-cr-120hp"
+   },
+   {
+    "titulo": "Byteflash – Skoda Superb III 1.6 TDI CR 120hp",
+    "url": "https://byteflash.co.uk/tuning-files/skoda/superb/2015-2019/1-6-tdi-cr-120hp/"
+   }
+  ]
+ },
+ {
+  "slug": "psa-1-6-ehdi-115",
+  "nombre": "1.6 e-HDi 115 CV",
+  "marca": "Peugeot / Citroën",
+  "tipo": "Diésel",
+  "codigos": "DV6C (9HD)",
+  "anios": "2010-2017",
+  "coches": "Peugeot 308 I y II, Citroën C4 II",
+  "cv": 115,
+  "nm": 270,
+  "cv1": [
+   139,
+   140
+  ],
+  "nm1": [
+   329,
+   330
+  ],
+  "distribucion": "psa-1-6-hdi-dv6",
+  "nota": "Es el 1.6 HDi de 8 válvulas con Stop & Start. Lleva correa; si toca cambiarla, hazlo antes de la repro.",
+  "fuentes": [
+   {
+    "titulo": "Chiptuningreseller – Peugeot 308 II 1.6 e-HDi 115 CV",
+    "url": "https://chiptuningreseller.com/chip-tuning/cars/peugeot/308/ph2-2014-2017/16-e-hdi/3832"
+   },
+   {
+    "titulo": "Less and More (file-service) – Peugeot 308 1.6 e-HDi 115hp",
+    "url": "https://lessandmore.file-service.com/tuning-specs/peugeot/308/2013-2017/16-e-hdi-115hp"
+   }
+  ]
+ },
+ {
+  "slug": "renault-1-0-tce-100",
+  "nombre": "1.0 TCe 100 CV",
+  "marca": "Renault / Dacia",
+  "tipo": "Gasolina",
+  "codigos": "H4D",
+  "anios": "2019-2023",
+  "coches": "Clio V, Captur II, Dacia Duster II y Jogger",
+  "cv": 100,
+  "nm": 160,
+  "cv1": [
+   125,
+   125
+  ],
+  "nm1": [
+   200,
+   200
+  ],
+  "distribucion": null,
+  "nota": "Tres cilindros turbo con cadena. Gana sobre todo par a medio régimen; la potencia sube poco.",
+  "fuentes": [
+   {
+    "titulo": "ND Auto Repairs – Dacia Sandero 1.0 TCe 100hp",
+    "url": "https://ndautorepairs.co.uk/remapping/dacia-sandero-2016-2020-1-0-tce-100hp/"
+   },
+   {
+    "titulo": "Chipupdate (file-service) – Dacia Jogger 1.0 TCe 100hp",
+    "url": "https://chipupdate.file-service.com/account/en/specs-pages/dacia/jogger/2022-g/10-tce-100hp"
+   }
+  ]
+ },
+ {
+  "slug": "ford-1-5-ecoboost-150",
+  "nombre": "1.5 EcoBoost 150 CV",
+  "marca": "Ford",
+  "tipo": "Gasolina",
+  "codigos": "1.5 EcoBoost de 4 cilindros",
+  "anios": "2014-2019",
+  "coches": "Focus III, Kuga II, C-Max II",
+  "cv": 150,
+  "nm": 240,
+  "cv1": [
+   190,
+   190
+  ],
+  "nm1": [
+   300,
+   340
+  ],
+  "distribucion": null,
+  "nota": "No confundir con el 1.5 EcoBoost de 3 cilindros del Focus IV y Kuga III. Revisa bujías y bobinas antes de la repro.",
+  "fuentes": [
+   {
+    "titulo": "Byteflash – Ford Focus 2014-2017 1.5 EcoBoost 150hp",
+    "url": "https://byteflash.co.uk/tuning-files/ford/focus/2014-2017/1-5-ecoboost-150hp/"
+   },
+   {
+    "titulo": "ND Auto Repairs – Ford Kuga 2013-2016 1.5 EcoBoost 150hp",
+    "url": "https://ndautorepairs.co.uk/remapping/ford-kuga-2013-2016-1-5-ecoboost-150hp/"
+   }
+  ]
+ },
+ {
+  "slug": "ford-1-0-ecoboost-140",
+  "nombre": "1.0 EcoBoost 140 CV",
+  "marca": "Ford",
+  "tipo": "Gasolina",
+  "codigos": "1.0 EcoBoost (Fox)",
+  "anios": "2013-2020",
+  "coches": "Fiesta Mk7 (Red/Black Edition) y Fiesta Mk8",
+  "cv": 140,
+  "nm": 180,
+  "cv1": [
+   145,
+   151
+  ],
+  "nm1": [
+   240,
+   251
+  ],
+  "distribucion": "ford-1-0-ecoboost",
+  "nota": "Ya sale de fábrica muy apretado, por eso gana poca potencia. La correa va en aceite: mira cuándo toca cambiarla.",
+  "fuentes": [
+   {
+    "titulo": "Chiptuningreseller – Ford Fiesta Mk8 1.0T EcoBoost 140",
+    "url": "https://chiptuningreseller.com/chip-tuning/cars/ford/fiesta/mk8-active-2017/10t-ecoboost/1907"
+   },
+   {
+    "titulo": "HG-Motorsport – Ford Fiesta Mk8 1.0T EcoBoost 140hp",
+    "url": "https://hg-motorsport.de/en/chiptuning/software-ford-fiesta-mk8-1.0t-ecoboost-140hp-2017-heute"
+   }
+  ]
+ },
+ {
+  "slug": "opel-2-0-cdti-170",
+  "nombre": "2.0 CDTI 170 CV",
+  "marca": "Opel",
+  "tipo": "Diésel",
+  "codigos": "A20DTH, B20DTH",
+  "anios": "2013-2017",
+  "coches": "Insignia A, Zafira C",
+  "cv": 170,
+  "nm": 400,
+  "cv1": [
+   195,
+   200
+  ],
+  "nm1": [
+   430,
+   450
+  ],
+  "distribucion": null,
+  "nota": "Hasta 2015 es el A20DTH, con correa; después llega el B20DTH. Mira la placa del motor antes de pedir el archivo.",
+  "fuentes": [
+   {
+    "titulo": "Less and More (file-service) – Opel Insignia 2013-2015 2.0 CDTI 170hp",
+    "url": "https://lessandmore.file-service.com/tuning-specs/opel/insignia/2013-2015/20-cdti-170hp"
+   },
+   {
+    "titulo": "Byteflash – Opel Zafira C 2011-2016 2.0 CDTI 170hp",
+    "url": "https://byteflash.co.uk/tuning-files/opel/zafira/c-2011-2016/2-0-cdti-170hp/"
+   }
+  ]
+ },
+ {
+  "slug": "fiat-1-6-multijet-105",
+  "nombre": "1.6 Multijet 105 CV",
+  "marca": "Fiat",
+  "tipo": "Diésel",
+  "codigos": "198A3000 (Multijet), 199B5000 (Multijet II)",
+  "anios": "2008-2020",
+  "coches": "Bravo II, Doblò II, 500L",
+  "cv": 105,
+  "nm": 290,
+  "cv1": [
+   140,
+   140
+  ],
+  "nm1": [
+   360,
+   360
+  ],
+  "distribucion": "fiat-1-6-multijet",
+  "nota": "El Multijet II del 500L da 320 Nm de serie. Lleva correa de distribución.",
+  "fuentes": [
+   {
+    "titulo": "ND Auto Repairs – Fiat Doblò 2015 1.6 Multijet 105hp",
+    "url": "https://ndautorepairs.co.uk/remapping/fiat-doblo-2015-1-6-multijet-105hp/"
+   },
+   {
+    "titulo": "Chiptuningreseller – Fiat Doblò 2015-2020 1.6 Multijet 105 HP",
+    "url": "https://chiptuningreseller.com/chip-tuning/cars/fiat/doblo/2015-2020/16-multijet/1708"
+   }
+  ]
+ },
+ {
+  "slug": "toyota-2-2-d-4d-150",
+  "nombre": "2.2 D-4D 150 CV",
+  "marca": "Toyota",
+  "tipo": "Diésel",
+  "codigos": "Familia 2AD",
+  "anios": "2005-2015",
+  "coches": "Avensis II (T25) y III (T27), RAV4 III y IV",
+  "cv": 150,
+  "nm": 340,
+  "cv1": [
+   174,
+   190
+  ],
+  "nm1": [
+   399,
+   440
+  ],
+  "distribucion": null,
+  "nota": "Motor de cadena. Antes de reprogramar, revisa la junta de culata y el consumo de aceite: en los primeros 2AD daban guerra. Los primeros Avensis T25 dan 310 Nm de serie.",
+  "fuentes": [
+   {
+    "titulo": "Chiptuningreseller – Toyota Avensis T270 2009-2015 2.2 D4D FAP 150 HP",
+    "url": "https://chiptuningreseller.com/chip-tuning/cars/toyota/avensis/t270-2009-2015/22-d4d-fap/19612"
+   },
+   {
+    "titulo": "Byteflash – Toyota Avensis 2009-2015 2.2 D-4D 150hp",
+    "url": "https://byteflash.co.uk/tuning-files/toyota/avensis/2009-2015/2-2-d-4d-150hp/"
+   }
+  ]
+ },
+ {
+  "slug": "hyundai-2-0-crdi-184",
+  "nombre": "2.0 CRDi 184 CV",
+  "marca": "Hyundai / Kia",
+  "tipo": "Diésel",
+  "codigos": "D4HA",
+  "anios": "2010-2015",
+  "coches": "Hyundai ix35, Kia Sportage III",
+  "cv": 184,
+  "nm": 383,
+  "cv1": [
+   205,
+   205
+  ],
+  "nm1": [
+   450,
+   450
+  ],
+  "distribucion": null,
+  "nota": "Motor de cadena. Revisa el embrague y la transmisión 4x4 antes de subir el par.",
+  "fuentes": [
+   {
+    "titulo": "ND Auto Repairs – Hyundai ix35 2009 2.0 CRDi 184hp",
+    "url": "https://ndautorepairs.co.uk/remapping/hyundai-ix35-2009-2-0-crdi-184hp/"
+   },
+   {
+    "titulo": "Less and More (file-service) – Hyundai ix35 2.0 CRDi 184hp",
+    "url": "https://lessandmore.file-service.com/tuning-specs/hyundai/ix35/2009-g/20-crdi-184hp"
+   }
+  ]
+ },
+ {
+  "slug": "hyundai-1-7-crdi-141",
+  "nombre": "1.7 CRDi 141 CV",
+  "marca": "Hyundai / Kia",
+  "tipo": "Diésel",
+  "codigos": "D4FD",
+  "anios": "2015-2018",
+  "coches": "Hyundai Tucson III, i40; Kia Sportage IV, Optima",
+  "cv": 141,
+  "nm": 340,
+  "cv1": [
+   169,
+   170
+  ],
+  "nm1": [
+   379,
+   380
+  ],
+  "distribucion": null,
+  "nota": "Con el cambio DCT de 7 marchas, confirma que el preparador limita el par a lo que aguanta la caja.",
+  "fuentes": [
+   {
+    "titulo": "Chiptuningreseller – Hyundai Tucson 2015-2018 1.7 CRDi 141 HP",
+    "url": "https://chiptuningreseller.com/chip-tuning/cars/hyundai/tucson/2015-2018/17-crdi/2243"
+   },
+   {
+    "titulo": "Chipupdate (file-service) – Hyundai Tucson 2015-2018 1.7 CRDi 141hp",
+    "url": "https://chipupdate-eu.file-service.com/account/en/specs-pages/hyundai/tucson/2015-2018/17-crdi-141hp"
+   }
+  ]
+ },
+ {
+  "slug": "mercedes-200d-160-om654",
+  "nombre": "200 d 160 CV (OM654 1.6)",
+  "marca": "Mercedes-Benz",
+  "tipo": "Diésel",
+  "codigos": "OM654 (1.6)",
+  "anios": "2018-2021",
+  "coches": "Clase C W205 restyling, Clase E W213",
+  "cv": 160,
+  "nm": 360,
+  "cv1": [
+   180,
+   183
+  ],
+  "nm1": [
+   400,
+   403
+  ],
+  "distribucion": null,
+  "nota": "Es el 1.6 diésel de la familia OM654, con cadena. Lleva AdBlue y filtro de partículas: deben quedar activos.",
+  "fuentes": [
+   {
+    "titulo": "Chiptuningreseller – Mercedes C W205 07/2018-2021 200d (1.6D)",
+    "url": "https://chiptuningreseller.com/chip-tuning/cars/mercedes-benz/c/624-w205-072018-2021/22260-200d-16d/22260"
+   },
+   {
+    "titulo": "Byteflash – Mercedes C W205 2018-2021 200d 160hp",
+    "url": "https://byteflash.co.uk/tuning-files/mercedes/c/w205-2018-2021/200d-160hp/"
+   }
+  ]
+ },
+ {
+  "slug": "nissan-2-0-dci-150",
+  "nombre": "2.0 dCi 150 CV",
+  "marca": "Nissan / Renault",
+  "tipo": "Diésel",
+  "codigos": "M9R",
+  "anios": "2007-2014",
+  "coches": "Nissan Qashqai J10, X-Trail T31; Renault Laguna III, Koleos",
+  "cv": 150,
+  "nm": 320,
+  "cv1": [
+   178,
+   180
+  ],
+  "nm1": [
+   380,
+   390
+  ],
+  "distribucion": null,
+  "nota": "Motor de cadena. En el Laguna da 340 Nm de serie. Revisa el volante bimasa antes de subir el par.",
+  "fuentes": [
+   {
+    "titulo": "ND Auto Repairs – Nissan Qashqai 2007-2013 2.0 dCi 150hp",
+    "url": "https://ndautorepairs.co.uk/remapping/nissan-qashqai-2007-2013-2-0-dci-150hp/"
+   },
+   {
+    "titulo": "Byteflash – Nissan X-Trail hasta 2014 2.0 dCi 150hp",
+    "url": "https://byteflash.co.uk/tuning-files/nissan/x-trail/upto-2014/2-0-dci-150hp/"
+   }
+  ]
+ },
+ {
+  "slug": "nissan-1-2-dig-t-115",
+  "nombre": "1.2 DIG-T 115 CV",
+  "marca": "Nissan",
+  "tipo": "Gasolina",
+  "codigos": "HRA2DDT",
+  "anios": "2014-2019",
+  "coches": "Qashqai J11, Pulsar, Juke F15",
+  "cv": 115,
+  "nm": 190,
+  "cv1": [
+   140,
+   144
+  ],
+  "nm1": [
+   230,
+   244
+  ],
+  "distribucion": null,
+  "nota": "Motor de cadena con turbo pequeño. Las cifras varían entre preparadores: pide el resultado en banco.",
+  "fuentes": [
+   {
+    "titulo": "Chiptuningreseller – Nissan Qashqai 2017-2019 1.2 DIG-T",
+    "url": "https://chiptuningreseller.com/chip-tuning/cars/nissan/qashqai/2017-2019/12-dig-t/9304"
+   },
+   {
+    "titulo": "ECUTech (file-service) – Nissan Qashqai 2017-2019 1.2 DIG-T 115hp",
+    "url": "https://ecutech.file-service.com/account/en/specs-pages/nissan/qashqai/2017-2019/12-dig-t-115hp-7930"
    }
   ]
  }
