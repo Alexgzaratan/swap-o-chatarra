@@ -3970,5 +3970,447 @@
     "url": "https://ecutech.file-service.com/account/en/specs-pages/nissan/qashqai/2017-2019/12-dig-t-115hp-7930"
    }
   ]
+ },
+ {
+  "slug": "vw-1-2-tsi-90",
+  "nombre": "1.2 TSI 90 CV",
+  "marca": "Volkswagen / Seat / Skoda",
+  "tipo": "Gasolina",
+  "codigos": "CJZC",
+  "anios": "2014-2017",
+  "coches": "Polo 6C, Ibiza 6J (restyling), Fabia III",
+  "cv": 90,
+  "nm": 160,
+  "cv1": [
+   130,
+   132
+  ],
+  "nm1": [
+   217,
+   230
+  ],
+  "distribucion": null,
+  "nota": "Es el 1.2 TSI de la familia EA211, con correa, distinto del antiguo 1.2 TSI de cadena. Antes de reprogramar revisa bujías y bobinas.",
+  "fuentes": [
+   {
+    "titulo": "CSC Motors – Skoda Fabia 1.2 TSI 90",
+    "url": "https://www.cscmotors.com/tuning-services/vehicle-stats/Skoda/fabia/2015/fabia-1-2-tsi-90hp-5241"
+   },
+   {
+    "titulo": "Chiptuning Reseller – Skoda Fabia III 1.2 TSI 90",
+    "url": "https://chiptuningreseller.com/chip-tuning/cars/skoda/fabia/2014-2021/12-tsi/4707"
+   }
+  ]
+ },
+ {
+  "slug": "vw-2-0-tdi-177",
+  "nombre": "2.0 TDI 177 CV",
+  "marca": "Volkswagen",
+  "tipo": "Diésel",
+  "codigos": "CFGC",
+  "anios": "2011-2015",
+  "coches": "Tiguan I, Sharan II",
+  "cv": 177,
+  "nm": 380,
+  "cv1": [
+   210,
+   215
+  ],
+  "nm1": [
+   430,
+   450
+  ],
+  "distribucion": "vw-2-0-tdi-common-rail",
+  "nota": "Es el 2.0 TDI common rail con correa de distribución. Revisa embrague y volante bimasa antes de subir el par, y que el filtro de partículas esté sano.",
+  "fuentes": [
+   {
+    "titulo": "CSC Motors – Tiguan 2.0 TDI CR 177",
+    "url": "https://www.cscmotors.com/remapping-stats/Volkswagen/tiguan/2011-2015/tiguan-2-0-tdi-cr-177hp-6057"
+   },
+   {
+    "titulo": "Dyno Chiptuning Files – Sharan 2.0 TDI CR 177",
+    "url": "https://dyno-chiptuningfiles.com/chiptuning-file/volkswagen-sharan-20-tdi-cr-177hp"
+   }
+  ]
+ },
+ {
+  "slug": "vw-1-4-tdi-80",
+  "nombre": "1.4 TDI 80 CV",
+  "marca": "Volkswagen / Seat / Skoda",
+  "tipo": "Diésel",
+  "codigos": "BNV, BMS",
+  "anios": "2005-2010",
+  "coches": "Polo 9N, Ibiza 6L, Fabia I y II",
+  "cv": 80,
+  "nm": 195,
+  "cv1": [
+   100,
+   105
+  ],
+  "nm1": [
+   245,
+   249
+  ],
+  "distribucion": "vw-1-4-tdi-pd",
+  "nota": "Tricilíndrico bomba-inyector con correa de distribución. Antes de subir el par revisa embrague, turbo e inyectores.",
+  "fuentes": [
+   {
+    "titulo": "Van Dijk (file-service) – Polo 9N3 1.4 TDI 80",
+    "url": "https://vandijksupportcenter.file-service.com/account/en/specs-pages/volkswagen/polo/2005-2009-9n3/14-tdi-80hp"
+   },
+   {
+    "titulo": "Celtic Tuning – Polo 9N3 1.4 TDI 80",
+    "url": "https://www.celtictuning.co.uk/services/performance-stats/volkswagen/polo-9n3-2005-2009/diesel/1-4-tdi-80-bhp-2005-2009-ECU-remap-chiptuning/"
+   }
+  ]
+ },
+ {
+  "slug": "psa-1-5-bluehdi-120",
+  "nombre": "1.5 BlueHDi 120 CV",
+  "marca": "Citroën / Peugeot",
+  "tipo": "Diésel",
+  "codigos": "DV5",
+  "anios": "2018-2024",
+  "coches": "C4 Cactus (restyling), C3 Aircross",
+  "cv": 120,
+  "nm": 300,
+  "cv1": [
+   142,
+   160
+  ],
+  "nm1": [
+   342,
+   350
+  ],
+  "distribucion": null,
+  "nota": "La versión de 120 CV va con cambio automático EAT6, que limita el par que admite. Mejor una repro moderada.",
+  "fuentes": [
+   {
+    "titulo": "CSC Motors – C4 Cactus 1.5 BlueHDi 120",
+    "url": "https://www.cscmotors.com/remapping-stats/Citroen/c4-cactus/2018/c4-cactus-1-5-bluehdi-120hp-7690"
+   },
+   {
+    "titulo": "Chiptuning Reseller – C4 Cactus 1.5 BlueHDi 120",
+    "url": "https://chiptuningreseller.com/chip-tuning/cars/citroen/c4-cactus/240-112017/24526-15-bluehdi/24526"
+   }
+  ]
+ },
+ {
+  "slug": "psa-1-6-thp-156",
+  "nombre": "1.6 THP 156 CV",
+  "marca": "Peugeot / Citroën",
+  "tipo": "Gasolina",
+  "codigos": "EP6CDT",
+  "anios": "2009-2016",
+  "coches": "308 I, 3008 I, C4 II",
+  "cv": 156,
+  "nm": 240,
+  "cv1": [
+   190,
+   190
+  ],
+  "nm1": [
+   300,
+   310
+  ],
+  "distribucion": null,
+  "nota": "Motor THP de cadena, propenso a que se estire y a acumular carbonilla en admisión. Revisa cadena, tensor y bujías antes de reprogramar.",
+  "fuentes": [
+   {
+    "titulo": "Less and More (file-service) – Peugeot 308 1.6 THP 156",
+    "url": "https://lessandmore.file-service.com/tuning-specs/peugeot/308/2007-2013/16-thp-156hp"
+   },
+   {
+    "titulo": "Dyno Chiptuning Files – Citroën C4 1.6 THP 156",
+    "url": "https://dyno-chiptuningfiles.com/chiptuning-file/citroen-c4-16-thp-156hp"
+   }
+  ]
+ },
+ {
+  "slug": "renault-1-2-tce-120",
+  "nombre": "1.2 TCe 120 CV",
+  "marca": "Renault",
+  "tipo": "Gasolina",
+  "codigos": "H5F",
+  "anios": "2013-2019",
+  "coches": "Clio IV, Captur I",
+  "cv": 120,
+  "nm": 190,
+  "cv1": [
+   134,
+   145
+  ],
+  "nm1": [
+   229,
+   240
+  ],
+  "distribucion": null,
+  "nota": "Antes de reprogramar comprueba el consumo de aceite y la cadena de distribución, puntos débiles conocidos del H5F. El par de serie sube a 205 Nm en el Clio IV manual desde 2016.",
+  "fuentes": [
+   {
+    "titulo": "Elaborazioni Taglienti (file-service) – Clio IV 1.2 TCe 120",
+    "url": "https://elaborazioni-taglienti.file-service.com/tuning-specs/renault/clio/4-ph1-2012-2016/12-tce-120hp"
+   },
+   {
+    "titulo": "Chiptuning Reseller – Captur 1.2 TCe 120",
+    "url": "https://chiptuningreseller.com/chip-tuning/cars/renault/captur-qm3/2013-2017/12-tce/4173"
+   }
+  ]
+ },
+ {
+  "slug": "ford-1-5-ecoblue-95",
+  "nombre": "1.5 EcoBlue 95 CV",
+  "marca": "Ford",
+  "tipo": "Diésel",
+  "codigos": "Z2DA",
+  "anios": "desde 2018",
+  "coches": "Focus IV",
+  "cv": 95,
+  "nm": 300,
+  "cv1": [
+   150,
+   151
+  ],
+  "nm1": [
+   340,
+   360
+  ],
+  "distribucion": null,
+  "nota": "Es la versión de acceso del mismo 1.5 EcoBlue de 120 CV, por eso gana tanto. El filtro de partículas y el AdBlue deben funcionar bien antes de tocar nada.",
+  "fuentes": [
+   {
+    "titulo": "Dyno Chiptuning Files – Focus 1.5 EcoBlue 95",
+    "url": "https://www.dyno-chiptuningfiles.com/tuning-file/ford-focus-15-ecoblue-95hp"
+   },
+   {
+    "titulo": "BR-Performance – Focus IV 1.5 EcoBlue",
+    "url": "https://www.br-performance.lu/en-lu/chiptuning/1-cars/23-ford/1123-focus/10139-iv-2019-2021/10144-1-5-ecoblue"
+   },
+   {
+    "titulo": "Chiptuning Reseller – Focus IV 1.5 EcoBlue 95",
+    "url": "https://chiptuningreseller.com/chip-tuning/cars/ford/focus/367-iv-2019-2021/1956-15-ecoblue/1956"
+   }
+  ]
+ },
+ {
+  "slug": "opel-1-3-cdti-90",
+  "nombre": "1.3 CDTI 90 CV",
+  "marca": "Opel",
+  "tipo": "Diésel",
+  "codigos": "Z13DTH",
+  "anios": "2005-2010",
+  "coches": "Corsa D, Astra H",
+  "cv": 90,
+  "nm": 200,
+  "cv1": [
+   102,
+   110
+  ],
+  "nm1": [
+   241,
+   250
+  ],
+  "distribucion": null,
+  "nota": "Es el 1.3 Multijet de origen Fiat, con cadena. Revisa cadena y embrague antes de subir el par. La mejora se nota sobre todo al recuperar.",
+  "fuentes": [
+   {
+    "titulo": "Chiptuning Reseller – Corsa D 1.3 CDTI 90",
+    "url": "https://chiptuningreseller.com/chip-tuning/cars/opel/corsa/773-d-2006-2014/3588-13-cdti/3588"
+   },
+   {
+    "titulo": "Less and More (file-service) – Corsa D 1.3 CDTI 90",
+    "url": "https://lessandmore.file-service.com/tuning-specs/opel/corsa/d-2006-2015/13-cdti-90hp"
+   }
+  ]
+ },
+ {
+  "slug": "opel-1-7-cdti-130",
+  "nombre": "1.7 CDTI 130 CV",
+  "marca": "Opel",
+  "tipo": "Diésel",
+  "codigos": "A17DTS",
+  "anios": "2010-2015",
+  "coches": "Astra J, Meriva B, Mokka",
+  "cv": 130,
+  "nm": 300,
+  "cv1": [
+   160,
+   167
+  ],
+  "nm1": [
+   350,
+   352
+  ],
+  "distribucion": "opel-1-7-cdti",
+  "nota": "Motor de origen Isuzu con correa de distribución: tenla al día antes de reprogramar. Revisa también embrague y volante bimasa.",
+  "fuentes": [
+   {
+    "titulo": "Less and More (file-service) – Astra J 1.7 CDTI 130",
+    "url": "https://lessandmore.file-service.com/tuning-specs/opel/astra/j-2009-2015/17-cdti-130hp"
+   },
+   {
+    "titulo": "ND Auto Repairs – Mokka 1.7 CDTI 130",
+    "url": "https://ndautorepairs.co.uk/remapping/opel-mokka-2012-2016-1-7-cdti-130hp/"
+   },
+   {
+    "titulo": "Chiptuning Reseller – Mokka 1.7 CDTI 130",
+    "url": "https://chiptuningreseller.com/chip-tuning/cars/opel/mokka/785-2012-2016/3667-17-cdti/3667"
+   }
+  ]
+ },
+ {
+  "slug": "fiat-1-6-multijet-130",
+  "nombre": "1.6 Multijet 130 CV",
+  "marca": "Fiat",
+  "tipo": "Diésel",
+  "codigos": "46346020",
+  "anios": "desde 2020",
+  "coches": "Tipo (restyling)",
+  "cv": 130,
+  "nm": 320,
+  "cv1": [
+   155,
+   167
+  ],
+  "nm1": [
+   380,
+   382
+  ],
+  "distribucion": "fiat-1-6-multijet",
+  "nota": "Evolución Euro 6d del 1.6 Multijet, con correa de distribución. Vigila el embrague y no alargues los cambios de aceite.",
+  "fuentes": [
+   {
+    "titulo": "Less and More (file-service) – Tipo 2021 1.6 Multijet 130",
+    "url": "https://lessandmore.file-service.com/tuning-specs/fiat/tipo/2021-g/16-multijet-130hp"
+   },
+   {
+    "titulo": "Chiptuning Reseller – Tipo 1.6 Multijet 130",
+    "url": "https://chiptuningreseller.com/chip-tuning/cars/fiat/tipo-tipo-cross/6098-102024/24703-16-multijet/24703"
+   }
+  ]
+ },
+ {
+  "slug": "toyota-2-2-d-4d-177",
+  "nombre": "2.2 D-4D 177 CV (D-CAT)",
+  "marca": "Toyota",
+  "tipo": "Diésel",
+  "codigos": "2AD-FHV",
+  "anios": "2005-2015",
+  "coches": "Avensis T25 y T27, RAV4 III, Auris I",
+  "cv": 177,
+  "nm": 400,
+  "cv1": [
+   185,
+   190
+  ],
+  "nm1": [
+   435,
+   440
+  ],
+  "distribucion": null,
+  "nota": "Los primeros 2AD-FHV tuvieron consumo de aceite y fallos de junta de culata. Comprueba el consumo y que el D-CAT regenere bien antes de reprogramar.",
+  "fuentes": [
+   {
+    "titulo": "Chiptuning Reseller – Avensis T25 2.2 D-4D 177",
+    "url": "https://chiptuningreseller.com/chip-tuning/cars/toyota/avensis/t250-2006-2009/22-d4d/4918"
+   },
+   {
+    "titulo": "Pree Chiptuning (file-service) – Avensis 2.2 D-4D D-CAT 177",
+    "url": "https://pree-chiptuning.file-service.com/account/en/specs-pages/toyota/avensis/2003-2009/22-d-4d-dcat-177hp"
+   }
+  ]
+ },
+ {
+  "slug": "hyundai-1-6-crdi-110",
+  "nombre": "1.6 CRDi 110 CV",
+  "marca": "Hyundai / Kia",
+  "tipo": "Diésel",
+  "codigos": "D4FB",
+  "anios": "2012-2018",
+  "coches": "i30 II, Ceed II",
+  "cv": 110,
+  "nm": 260,
+  "cv1": [
+   145,
+   145
+  ],
+  "nm1": [
+   320,
+   320
+  ],
+  "distribucion": null,
+  "nota": "Motor sencillo y con margen, pero lleva filtro de partículas. Si el coche hace sobre todo trayectos cortos, revisa su carga antes.",
+  "fuentes": [
+   {
+    "titulo": "Less and More (file-service) – Kia pro_cee'd 1.6 CRDi 110",
+    "url": "https://lessandmore.file-service.com/tuning-specs/kia/proceed/2013-2015/16-crdi-110hp"
+   },
+   {
+    "titulo": "Byteflash – Kia Ceed 1.6 CRDi 110",
+    "url": "https://byteflash.co.uk/tuning-files/kia/ceed/2015-2017/1-6-crdi-110hp/"
+   }
+  ]
+ },
+ {
+  "slug": "mercedes-220-cdi-150-om646",
+  "nombre": "220 CDI 150 CV",
+  "marca": "Mercedes-Benz",
+  "tipo": "Diésel",
+  "codigos": "OM646",
+  "anios": "2002-2011",
+  "coches": "Clase C W203, Clase E W211, CLC",
+  "cv": 150,
+  "nm": 340,
+  "cv1": [
+   175,
+   175
+  ],
+  "nm1": [
+   400,
+   400
+  ],
+  "distribucion": null,
+  "nota": "Revisa antes las arandelas de los inyectores, que en este motor suelen fugar, y el turbo. Con inyectores cansados la repro no sirve de nada.",
+  "fuentes": [
+   {
+    "titulo": "ND Auto Repairs – E W211 220 CDI 150",
+    "url": "https://ndautorepairs.co.uk/remapping/mercedes-benz-e-w211-2002-2006-220-cdi-150hp/"
+   },
+   {
+    "titulo": "Byteflash – E W211 220 CDI 150",
+    "url": "https://byteflash.co.uk/tuning-files/mercedes/e/w211-2002-2006/220-cdi-150hp/"
+   }
+  ]
+ },
+ {
+  "slug": "ford-2-0-ecoblue-190",
+  "nombre": "2.0 EcoBlue 190 CV",
+  "marca": "Ford",
+  "tipo": "Diésel",
+  "codigos": "BCCC, YMCC",
+  "anios": "desde 2018",
+  "coches": "S-Max II, Galaxy III, Mondeo V",
+  "cv": 190,
+  "nm": 400,
+  "cv1": [
+   200,
+   206
+  ],
+  "nm1": [
+   450,
+   456
+  ],
+  "distribucion": null,
+  "nota": "Es el EcoBlue que sustituyó al 2.0 TDCi, otro motor distinto. La ganancia de potencia es pequeña; lo que más mejora es el par.",
+  "fuentes": [
+   {
+    "titulo": "Chiptuning Reseller – S-Max II 2.0 EcoBlue 190",
+    "url": "https://chiptuningreseller.com/chip-tuning/cars/ford/s-max/2018/20-ecoblue/20336"
+   },
+   {
+    "titulo": "Byteflash – S-Max 2.0 190",
+    "url": "https://byteflash.co.uk/tuning-files/ford/s-max/2015/2-0-tdci-190hp/"
+   }
+  ]
  }
 ]

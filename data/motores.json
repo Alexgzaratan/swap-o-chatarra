@@ -597,5 +597,82 @@
         "url": "https://alfaworkshop.co.uk/alfa_romeo_timing_belts.shtml"
       }
     ]
+  },
+  {
+    "slug": "opel-1-6-16v-ecotec",
+    "nombre": "1.6 16V Ecotec",
+    "marca": "Opel",
+    "codigos": "Z16XEP, Z16XER, A16XER",
+    "anios": "2004-2016",
+    "coches": "Astra H, Astra J, Zafira B",
+    "tipo": "Correa seca",
+    "km": 150000,
+    "anos": 6,
+    "km_severo": null,
+    "nota": "Opel pedía 150.000 km o 10 años hasta 2010; desde 2011 el plan baja a 6 años. Usamos 6 años: si se rompe, el motor queda muy dañado.",
+    "fuentes": [
+      {
+        "titulo": "Haynes – Opel Astra H 2004-2012 Maintenance Plans",
+        "url": "https://uk.haynes.com/pages/maintenance-plans-car-opel-astra-h-classic-iii-2004-2012"
+      },
+      {
+        "titulo": "Haynes – Opel Astra J 2010-2017 Maintenance Plans",
+        "url": "https://uk.haynes.com/de/pages/maintenance-plans-car-opel-astra-j-2010-2017"
+      },
+      {
+        "titulo": "CompleteCar.ie – When to change an Opel Astra's timing belt",
+        "url": "https://www.completecar.ie/askusanything/question/13067/When-to-change-an-Opel-Astras-timing-belt"
+      }
+    ]
+  },
+  {
+    "slug": "fiat-1-2-1-4-8v-fire",
+    "nombre": "1.2 8V / 1.4 8V FIRE",
+    "marca": "Fiat",
+    "codigos": "169A4000, 199A4000, 199A7000, 350A1000",
+    "anios": "2005-2013",
+    "coches": "Grande Punto, Panda",
+    "tipo": "Correa seca",
+    "km": 120000,
+    "anos": 5,
+    "km_severo": 60000,
+    "nota": "Fiat pide 120.000 km o 5-6 años según el manual; usamos 5 años. En ciudad con muchos ralentís, frío o polvo, el manual del Panda baja a 60.000 km o 4 años.",
+    "fuentes": [
+      {
+        "titulo": "Haynes – Fiat Grande Punto 2006-2013 Maintenance Plans",
+        "url": "https://uk.haynes.com/pages/maintenance-plans-car-fiat-grande-punto-2006-2013"
+      },
+      {
+        "titulo": "Manual del propietario Fiat Panda (ManualsLib, p. 132)",
+        "url": "https://www.manualslib.com/manual/3223869/Fiat-Panda.html?page=132"
+      },
+      {
+        "titulo": "Manual Fiat Panda (ManualsDir, p. 175)",
+        "url": "https://www.manualsdir.com/manuals/240331/fiat-panda.html?page=175"
+      }
+    ]
+  },
+  {
+    "slug": "renault-1-4-1-6-8v-k7j-k7m",
+    "nombre": "1.4 / 1.6 8V MPI",
+    "marca": "Renault / Dacia",
+    "codigos": "K7J, K7M",
+    "anios": "2004-2012",
+    "coches": "Sandero I, Logan I",
+    "tipo": "Correa seca",
+    "km": 80000,
+    "anos": 4,
+    "km_severo": null,
+    "nota": "Hasta mediados de 2011 el plan era 90.000 km o 4 años; después, 80.000 km o 6 años. Usamos lo más corto de cada uno: una correa rota puede doblar válvulas.",
+    "fuentes": [
+      {
+        "titulo": "Haynes – Dacia Sandero I 2008-2012 Maintenance Plans",
+        "url": "https://uk.haynes.com/pages/maintenance-plans-car-dacia-sandero-i-2008-2012"
+      },
+      {
+        "titulo": "MyMotorList – Motor Renault K7M",
+        "url": "https://mymotorlist.com/engines/renault/k7m/"
+      }
+    ]
   }
 ]

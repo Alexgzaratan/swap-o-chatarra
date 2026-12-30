@@ -80,9 +80,16 @@
           { "nombre": "1.6 16V 105 / 115 CV", "motor": "renault-1-6-16v-k4m" }
         ]}
       ]},
+      { "modelo": "Logan", "generaciones": [
+        { "nombre": "Logan I", "anios": "2004-2013", "motores": [
+          { "nombre": "1.6 MPI (K7M)", "motor": "renault-1-4-1-6-8v-k7j-k7m" }
+        ]}
+      ]},
       { "modelo": "Sandero", "generaciones": [
         { "nombre": "Sandero I", "anios": "2008-2012", "motores": [
-          { "nombre": "1.5 dCi 70 / 85 / 90 CV", "motor": "renault-1-5-dci-k9k" }
+          { "nombre": "1.5 dCi 70 / 85 / 90 CV", "motor": "renault-1-5-dci-k9k" },
+          { "nombre": "1.4 MPI 75 CV (K7J)", "motor": "renault-1-4-1-6-8v-k7j-k7m" },
+          { "nombre": "1.6 MPI 85 / 90 CV (K7M)", "motor": "renault-1-4-1-6-8v-k7j-k7m" }
         ]},
         { "nombre": "Sandero II", "anios": "2012-2020", "motores": [
           { "nombre": "1.5 dCi 75 / 90 CV", "motor": "renault-1-5-dci-k9k" }
@@ -101,6 +108,18 @@
       { "modelo": "Doblò", "generaciones": [
         { "nombre": "Doblò II (restyling)", "anios": "2015-2019", "motores": [
           { "nombre": "1.6 Multijet 120 CV", "motor": "fiat-1-6-multijet" }
+        ]}
+      ]},
+      { "modelo": "Grande Punto", "generaciones": [
+        { "nombre": "Grande Punto", "anios": "2006-2013", "motores": [
+          { "nombre": "1.2 8V 65 CV", "motor": "fiat-1-2-1-4-8v-fire" },
+          { "nombre": "1.2 8V 70 CV", "motor": "fiat-1-2-1-4-8v-fire" },
+          { "nombre": "1.4 8V 75 CV", "motor": "fiat-1-2-1-4-8v-fire" }
+        ]}
+      ]},
+      { "modelo": "Panda", "generaciones": [
+        { "nombre": "Panda III", "anios": "2012-actualidad", "motores": [
+          { "nombre": "1.2 8V 69 CV", "motor": "fiat-1-2-1-4-8v-fire" }
         ]}
       ]},
       { "modelo": "Stilo", "generaciones": [
@@ -196,11 +215,14 @@
     "modelos": [
       { "modelo": "Astra", "generaciones": [
         { "nombre": "Astra H", "anios": "2004-2009", "motores": [
-          { "nombre": "1.9 CDTI 120 / 150 CV", "motor": "opel-1-9-cdti" }
+          { "nombre": "1.9 CDTI 120 / 150 CV", "motor": "opel-1-9-cdti" },
+          { "nombre": "1.6 16V 105 CV (Z16XEP)", "motor": "opel-1-6-16v-ecotec" },
+          { "nombre": "1.6 16V 115 CV (Z16XER)", "motor": "opel-1-6-16v-ecotec" }
         ]},
         { "nombre": "Astra J", "anios": "2009-2015", "motores": [
           { "nombre": "2.0 CDTI 160 CV (desde 2010)", "motor": "opel-2-0-cdti-a20dth" },
-          { "nombre": "1.7 CDTI 110 / 125 / 130 CV", "motor": "opel-1-7-cdti" }
+          { "nombre": "1.7 CDTI 110 / 125 / 130 CV", "motor": "opel-1-7-cdti" },
+          { "nombre": "1.6 16V 115 CV (A16XER)", "motor": "opel-1-6-16v-ecotec" }
         ]}
       ]},
       { "modelo": "Corsa", "generaciones": [
@@ -230,7 +252,8 @@
       ]},
       { "modelo": "Zafira", "generaciones": [
         { "nombre": "Zafira B", "anios": "2005-2010", "motores": [
-          { "nombre": "1.9 CDTI 120 / 150 CV", "motor": "opel-1-9-cdti" }
+          { "nombre": "1.9 CDTI 120 / 150 CV", "motor": "opel-1-9-cdti" },
+          { "nombre": "1.6 16V 115 CV (Z16XER)", "motor": "opel-1-6-16v-ecotec" }
         ]}
       ]}
     ]
